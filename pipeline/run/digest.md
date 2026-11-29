@@ -1,6 +1,6 @@
-Anthropic Atlas · 2026-11-28
+Anthropic Atlas · 2026-11-29
 **Без существенных новостей**
 Новых событий и публикаций нет.
 
-Автоматическая проверка источников: доступны 13, недоступны: sec-edgar, gnews-anthropic, gnews-claude, gnews-people, gnews-ipo, gnews-ru.
+Автоматическая проверка источников: доступны 18, недоступны: sec-edgar.
 Доска: https://anthropic-atlas.vercel.app
