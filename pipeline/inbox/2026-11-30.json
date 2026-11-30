@@ -1,0 +1,1321 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T08:58:43.286Z",
+  "sources": [
+    {
+      "id": "anthropic-sitemap",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    },
+    {
+      "id": "claude-sitemap",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    },
+    {
+      "id": "watch-alignment",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    },
+    {
+      "id": "api-release-notes",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    },
+    {
+      "id": "apps-release-notes",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    },
+    {
+      "id": "claude-code-changelog",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    },
+    {
+      "id": "sec-edgar",
+      "ok": false,
+      "failingDays": 12,
+      "error": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=anthropic&type=&dateb=&owner=include&count=40&output=atom: HTTP 403"
+    },
+    {
+      "id": "status",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    },
+    {
+      "id": "gnews-anthropic",
+      "ok": true,
+      "baseline": false,
+      "count": 40
+    },
+    {
+      "id": "gnews-claude",
+      "ok": true,
+      "baseline": false,
+      "count": 25
+    },
+    {
+      "id": "gnews-people",
+      "ok": true,
+      "baseline": false,
+      "count": 9
+    },
+    {
+      "id": "gnews-ipo",
+      "ok": true,
+      "baseline": false,
+      "count": 20
+    },
+    {
+      "id": "gnews-ru",
+      "ok": true,
+      "baseline": false,
+      "count": 15
+    },
+    {
+      "id": "watch-leadership",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    },
+    {
+      "id": "watch-ltbt",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    },
+    {
+      "id": "watch-models",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    },
+    {
+      "id": "watch-deprecations",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    },
+    {
+      "id": "watch-pricing",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    },
+    {
+      "id": "watch-rsp",
+      "ok": true,
+      "baseline": false,
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "2391639798d9",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWVBUmY3TmFFX2ZQdVoyNVRFYkFLcm4xdG84cVBtZ0ZKUDMxWTIxX0tYTmt3Ujlub0lJNWJuVHp5S3ZCOEYyTGFtVjYwRVlqZ1NJZ1VxZmN0QURkYmRwUnpoS2EzMVg1LU8taEw1NmhxV1B0MW8tT283WWRVTEFxam1JUnF4RzBkMjlDSHNWRWkxeDVZcjNDOA?oc=5",
+      "title": "If You Invested $1,000 in Anthropic at Its IPO Price, Here's What You'd Have Today - Yahoo Finance",
+      "snippet": "If You Invested $1,000 in Anthropic at Its IPO Price, Here's What You'd Have Today Yahoo Finance",
+      "published": "2026-11-30T03:20:00.000Z",
+      "outlet": "Yahoo Finance"
+    },
+    {
+      "id": "3fb420f68ab9",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM3BHeUlhT1d5RVpIb01SUVJlcDJ0RGJqVk0tTWtCcVpNM1BuSG9ycG5XOV9KQnQ3TVpVaTVqT090aF9FcWp3ZGNFWkVsblJNS3RlZDNzMXhZT3Y5MHFjeTJTcXFfOTVKeURsdlQ4WXZxNXhIUlBBMjlSTnJxSEFxNVpWRlk0c3BHM01XTWxXZlhheU1QOGRnRU9zZFJFODBKVFF2M2t5dEtLZTFCQnF0bS1wd1d3LVBMV09ILU1xLXFCM2hm?oc=5",
+      "title": "If You Invested $1,000 in Anthropic at Its IPO Price, Here's What You'd Have Today - The Motley Fool",
+      "snippet": "If You Invested $1,000 in Anthropic at Its IPO Price, Here's What You'd Have Today The Motley Fool",
+      "published": "2026-11-30T03:00:00.000Z",
+      "outlet": "The Motley Fool"
+    },
+    {
+      "id": "d262d4fda751",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd2doUW9FZHY0WkFrQ1BkYUxraDlWbzJlOElUZUpPbUwwa3A2SWdOSUtfNzVlOFJETUlWX3pfRU1RalN1Vjdrdmo0VUs4dzhZMm9CM0FqX2RWbTI0N20xcmlZVWVvaklVVjRvdExzVEVyUnk0Q1F3c0hZMXoxZHZ3NkNLbHFyd043QUkxN1RSV2d2WHoxeUNfenNOQjlsR1VyRFVZem1JSnd1NTYxdGl5Z2lYaS1mVEVHc2pxYlRZT3R6QUJGY0RF?oc=5",
+      "title": "Australian state pauses Anthropic's big data centre application until 2027 - Reuters",
+      "snippet": "Australian state pauses Anthropic's big data centre application until 2027 Reuters",
+      "published": "2026-11-30T08:16:10.000Z",
+      "outlet": "Reuters"
+    },
+    {
+      "id": "fff04d5bd16b",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW5OUmN1cncxYWF1UHVlaHVxUy1oaklaTG1uYkZmT3pzYkdmSVhNMWN4LU8yM01kcHdaSmhMaVhTMWpIckZRMzQ3dFNxc2t3d1JvU0x5dWdzeUxFckhXMUlOcGdUZUZJc3hmVUowU3p1eXBHcVBoNENENHA0emtaV1NiQjJ0Q1FsOGdydWExSm1aY2RKTk9xYXY3QVMteHVVWGtiVVJZSktsVzBS?oc=5",
+      "title": "Anthropic's IPO Broke Records, But Should You Buy ANT Here? - Forbes",
+      "snippet": "Anthropic's IPO Broke Records, But Should You Buy ANT Here? Forbes",
+      "published": "2026-11-29T14:16:38.000Z",
+      "outlet": "Forbes"
+    },
+    {
+      "id": "6088e905b362",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZVSHJ3eHB1Rjg0NUpqT2dHSGp5ck03TUM0a2ZIVzRoci1XSzZhWDhGdDlMSlI4M2xidWFoTUhLdmhmUmlGRVZZNTFmRE9jVHJkQ1ZCZVRadmUxTVI3UmRkemlMTXVPVVFuTmd6RTBRYXpYa04wZFhENm93Y0dyOTNvcjd3c3hEcUduUnFfSVlmUmNEUGpKN1ctb1VFTnplN1RLTk4tdHFrRjBBZGZlYUp4Zw?oc=5",
+      "title": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography - New York Post",
+      "snippet": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography New York Post",
+      "published": "2026-11-29T21:55:00.000Z",
+      "outlet": "New York Post"
+    },
+    {
+      "id": "5638ea22fc0e",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LUFFNWGVVMkNGRnBZQmtJaEtBaktBV0xoR2hIX0haRnJnaHNoLUZCeE42VTgxVXlZamRUVEdGbW05d0ZmdF9aMkRBSERELU5VU3hnVGlnZGdvMkw0MTl4dUEyLWxxSzZxa1hYZlhGb0N5MDBody1la2hB?oc=5",
+      "title": "Anthropic IPO: did Wall Street cede too much control? - TheBanker.com",
+      "snippet": "Anthropic IPO: did Wall Street cede too much control? TheBanker.com",
+      "published": "2026-11-30T06:20:53.000Z",
+      "outlet": "TheBanker.com"
+    },
+    {
+      "id": "c39282337fa9",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWGoteXBFMFJxMGFpRzNhUU1lUjRoTmZpS0wtdkpuOU5EWEFubjQzRUVLbjBnMDBzZktTMUdZV1doV0c1U1VLRWQ4bjZxcVFwWEI1SUN6MWliWDNRbUlpaFc2Z3dKU2xTQUhlTjN1RndsSUVqeXE2YzAwTGwzUGJ0S2RERWg0SVdERzI1MjJEejJxanZ5TWNrQkxYbTNFdmhkX0s2Y19DVjlscDhFdlpzT3FMMWxtVkZrZTNvRkNpRkhhdzczQXRpQXJzajdSVnBfMlg2TGJEVmlPTGs?oc=5",
+      "title": "ANT: Anthropic Stock Extends Gains After 11% Friday Pop Lifts Price Above IPO Level - TradingView",
+      "snippet": "ANT: Anthropic Stock Extends Gains After 11% Friday Pop Lifts Price Above IPO Level TradingView",
+      "published": "2026-11-30T07:26:00.000Z",
+      "outlet": "TradingView"
+    },
+    {
+      "id": "6866ebc08beb",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemZNSzFTUHVMV09JaVNYQ0ZvT09IdjB1RXA2VFZ5SU9nQ3J6aHgwSkc3S1lnRG1GV052dGtXTnpqMkQwamdad1gwQjZ4SFg5cGFSWHNDTjZORTc2MU9FaFl1ajNNRWI2N2ZsU0Foa3Z3SkVydmlQTEJUM01IZF9vYTF5dnpjZlcySmx6Z0pvWHRqSlZPX19heGVOSzFyVTA1OTVYQkNTcFZjUQ?oc=5",
+      "title": "S&P500 Forecast: SPX jumps ahead of Anthropic’s record IPO - FOREX.com",
+      "snippet": "S&P500 Forecast: SPX jumps ahead of Anthropic’s record IPO FOREX.com",
+      "published": "2026-11-30T06:20:30.000Z",
+      "outlet": "FOREX.com"
+    },
+    {
+      "id": "dcb71e0e50c3",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVNYTG1hUk5sSGxmeWQwc1B3NTRpNVJsbmVDMWpIaFZXWFB3YVctN1FXbTk0QWNZeXdYeDJUNmkyb2FxYk9lV19DSG5mM0wtR1NJMDJfVWtLTE5ZblhQb3V2TXJZdUdWbWt1T25HVmhYWTZxRXlkOThsc0dsUWNpS24zT0owMVpfRkxGc0RvVnFDd0d1QzJabWgwZzA4S1dnNVpJdVl3?oc=5",
+      "title": "Anthropic nears deal to anchor Asia's largest AI data center in Korea - Dealroom",
+      "snippet": "Anthropic nears deal to anchor Asia's largest AI data center in Korea Dealroom",
+      "published": "2026-11-30T07:36:04.000Z",
+      "outlet": "Dealroom"
+    },
+    {
+      "id": "60cbf5b15287",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTM5c3hoOWk2c0ZSU2tnRXhWTFJkQlZhbHNDUmg4cVc2T1lTczNPNnl4eVJwQlJ1WWdXQ1k5RXA2bGNfV05Td0JmVUdUNlVpTmNCdWZMNGRQZGZSSkRxNHpYTEY1U3RXbDI4MFBBS04weXB4Q3VjNFV1UnpPd3BlZ0hZaUx0UDNSVGFfS3FWcWZGUjQ0NVA5SGc3LWhwWVk?oc=5",
+      "title": "Anthropic: High-Value AI Demands Organisational Change - Artificial Lawyer",
+      "snippet": "Anthropic: High-Value AI Demands Organisational Change Artificial Lawyer",
+      "published": "2026-11-30T08:07:57.000Z",
+      "outlet": "Artificial Lawyer"
+    },
+    {
+      "id": "127dc49060e0",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2TmtUYTAxMjRRZmVnLWN1SjlISmZQVFB4V1MzRzZGRmhfTXZfNEdQaUhPWG0zdDFsWi1YeUp1Q3dvQVhsUGgzUmI4V29VbGZGNHg0NlBTUFZLNEU0WEJqaTZ1b3FiMGVjcHFzbkY1eWVXMHdMcDltU2FIalFVZw?oc=5",
+      "title": "Should You Buy Anthropic Below Its IPO Price? Here’s What History Says. - AOL.com",
+      "snippet": "Should You Buy Anthropic Below Its IPO Price? Here’s What History Says. AOL.com",
+      "published": "2026-11-30T08:20:02.000Z",
+      "outlet": "AOL.com"
+    },
+    {
+      "id": "0cdaa7f81635",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NNGlGTkdjem16UFY0YkhXNVVpQzRlelZ5MXg2QXAtU0lmYnVmeEFpU2RNakVEaGUzN3VaNjhvNFUzS2xnX1ZfNHh1d2d1MDFHQ3c5bUtsY2I2RUNmV2swNzJ4ZFJaVkk2THQ0LXI3WndJY053cVBNV0pjYXpUUW8?oc=5",
+      "title": "SpaceX and Anthropic listings flip the US stock supply story - Crypto Briefing",
+      "snippet": "SpaceX and Anthropic listings flip the US stock supply story Crypto Briefing",
+      "published": "2026-11-30T07:43:40.000Z",
+      "outlet": "Crypto Briefing"
+    },
+    {
+      "id": "7a8496612e19",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQTEdyZGIteVo1VEp3R2swNDk5WW9GS2U5dWpWQmRSVVlLQWd3YUtJMlhLaDFWUDJyNGZhVERXVnU5cnpfUkk3V3lmay0zbTVaM0E4RC05cXBoZHNhLVhqeGJUTWJ1X3BINmNoRk55aExILWIya09yQjVwQ21UQVB5QlpMY1BESlczWHNZeER5WklMX3c1dVdHM3AzVTFnVWlCVTdadndLdmozbDNvMWZhUXdnaDR3RUF2NWlzYWV3VThvLUpxMnhQOWJXSzViV01pOVRULXduSklUc0RUZmlKVVFSYTdjZ2tBRzNTOUhqMWhiNVE1TlNHQ2RzRUhjYU5PcVJDOEdjMUoyOFFEeTlNUnBMdmFMdVNpSVJUZEdmWnBLY0hzdHB2ZUdxSlVoN2ExU1BlQWJn?oc=5",
+      "title": "Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock? - The Motley Fool",
+      "snippet": "Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock? The Motley Fool",
+      "published": "2026-11-30T05:00:02.000Z",
+      "outlet": "The Motley Fool"
+    },
+    {
+      "id": "fb6e713538a5",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWJFYnV3dDJQSUd2X0RwWnlSUnBhN21KWlZLWlMzbDNxQTlEN01YOWgtOUdnSUJYTE9Xc1pFX2dvUEVBS01PeW5sb2VPQjBFRzhubS1ZMXhfQjRmbmFmNGZjNFlqczItbFpObjRvaDJqSjJLdlpwNDlIX2pub2dUQkQ0dk5NZXljV0U3c0xSNGNEc1lmZTNoaXVsS3ZCaXpmZmJSYkJKNHcydHZVZ2VJc3RfZ3FvcTFE?oc=5",
+      "title": "Giant AI stock listings undercut key source of support for US stocks - Reuters",
+      "snippet": "Giant AI stock listings undercut key source of support for US stocks Reuters",
+      "published": "2026-11-30T06:02:00.000Z",
+      "outlet": "Reuters"
+    },
+    {
+      "id": "280f8fabe6ef",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR3AyUVB5aXhCTS1pNEJTR2pIeXZrdE10ek1GLVFYYnRZbXJtR2M2Zm0yLUdwWl9ad1BGT3k2clRNSlN1UTZqbmhLbFptNGhJLWRKWENNUFZQbTYwdnVWajJlT3cyaE9rNkFaMXIwNjlGTUJZci11OUJaLW1aSG5iY1NNUG0zUGIyVlY0dlRzMEY1OWZZSGZpc090bW1ENUVPa0JUVm1abmFBeHNWVTJJcWpPdHZjVjV0R0lDZzhNaDl5aFBGRnFfanVTODkzNmM5cVlKRnFja21ha1hzQU9ObllEc05IUEF0?oc=5",
+      "title": "Anthropic's IPO Was Supposed to Boost the AI Trade. Nvidia's Rebound Did Instead. Here's What I'm Doing With ANT. - The Motley Fool",
+      "snippet": "Anthropic's IPO Was Supposed to Boost the AI Trade. Nvidia's Rebound Did Instead. Here's What I'm Doing With ANT. The Motley Fool",
+      "published": "2026-11-30T07:47:02.000Z",
+      "outlet": "The Motley Fool"
+    },
+    {
+      "id": "b49f71c7cddb",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWk1PZXdhM01wcVE1aTRxVkF4VnBLUXpGZFVreWpJUXlzNWhvUndxZ0VIWHBJSjJlM2llb1pVY2NmU3NWOFk4bXV0QURLSFFid1otb1ZvVWVENTBZOTZwajRNUUx2X0NJZWFVNEVGXzdCalR3VGsyMXFTYndnNlB2ZzExUTVheG5V?oc=5",
+      "title": "Forget Anthropic and SpaceX! These 2 beaten-down UK growth stocks are forecast to grow 50% and 67% in a year - Yahoo Finance UK",
+      "snippet": "Forget Anthropic and SpaceX! These 2 beaten-down UK growth stocks are forecast to grow 50% and 67% in a year Yahoo Finance UK",
+      "published": "2026-11-30T07:59:00.000Z",
+      "outlet": "Yahoo Finance UK"
+    },
+    {
+      "id": "b4f0badbecf2",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ1REQWZKUU9kTm1YZnB3aWFLS3RjbTd6cG5NNHQyM1cxOWNrdXZkVGwzWVVfQjNqSDl6aTJHUEhyUWlobGZfOFBFbTBMblFqSS1rekYwdG1GVVJJVUFGTV9OSHhwak1RLXNVRWVENG02UmYwNXBhUXdXREl3VWlXRXU5UVpaZXhtZ1JNUzVXTHVnamdlMTFmNlpOVXpQS2JqbWI3OFZyUTJFb1BnazkwUnBWajFJVmg1cE0wODlObFFmOEViaTNlZG5pVkl4SVB4MmZNRUFNNFU?oc=5",
+      "title": "Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work After Issue Goes Viral Online - Tech Times",
+      "snippet": "Anthropic Denies Claude AI Chatbot Is Sabotaging Users' Work After Issue Goes Viral Online Tech Times",
+      "published": "2026-11-30T07:41:17.000Z",
+      "outlet": "Tech Times"
+    },
+    {
+      "id": "ffbfb0d16cc0",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTdvcWJxYkFvZTFESmd4YVduMlFWVmROc0duX1RYUTFzR09zTkNTMWVsM0dZakFWbEtPRDZUaG85YzVPOGNpVjVvZ2RGNVc2TWZjaHZ2WERROW5xRDgyWW1YU3pkeXJKVmV6WlJUUEE4cFRDejI3a2g1cjhnaExpZm9XOWtmZGlCeEdiN1hsRlFPcFEwOWI2VFVvNWE4X3kzbjlXQ3pPTHRRdTZGYjBRZXBIRVd3dVFiVllRc3Q2MXFRQQ?oc=5",
+      "title": "Key facts: Anthropic Run Rate Hits $89.1B; 1,900+ Customers Top $1M - TradingView",
+      "snippet": "Key facts: Anthropic Run Rate Hits $89.1B; 1,900+ Customers Top $1M TradingView",
+      "published": "2026-11-30T08:00:00.000Z",
+      "outlet": "TradingView"
+    },
+    {
+      "id": "85d50336a138",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbXVaX2p5WUF5QzBZekN6aldfdVJoY1V0VU1WY2VuYllqT2VLUFVMQTI1WXpVazlGYzdFRlZEblY4MFhhNnBPTXdwNmFmb3FJNkJiY2ZFRXIwRTU5V2F4SzQxWlZreUMwQUEtenp5U2FPVDMwbE9naFdwelpsVzg5eGxRVjdIMUNZS3ZlSzQ0cms4OWdhcnhyeVJtNVYwN1ZQdk5sUA?oc=5",
+      "title": "Anthropic Denies Claude Sabotage Claims After Study Finds 62% More Steps on Tasks - The SOFX Report",
+      "snippet": "Anthropic Denies Claude Sabotage Claims After Study Finds 62% More Steps on Tasks The SOFX Report",
+      "published": "2026-11-30T05:18:55.000Z",
+      "outlet": "The SOFX Report"
+    },
+    {
+      "id": "fbe7a43dc78d",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemRCUXlpeHdFVzMtOEhhUi1lY2J3dENaeFFqX1d2aWw2RHlEci1ac2dMN09USU9TV3FsZkNPQnVSUTVrb3hjbjhnUHhGNndtZ1hMU0NZdkRSbGh0TlZLN0tXLVZQaU9SWVJ0SkliTllPUFF6cmpOLVNyZ1Z2SnZ0b2VQdHMwMnpaZVA3dGt4cFk5emh2Rlc0QTluYzFZaEpsS2lqWEEzQzg?oc=5",
+      "title": "Anthropic IPO prompts San Francisco real estate agents to rethink traditional home-selling calendar - The Business Journals",
+      "snippet": "Anthropic IPO prompts San Francisco real estate agents to rethink traditional home-selling calendar The Business Journals",
+      "published": "2026-11-29T20:41:00.000Z",
+      "outlet": "The Business Journals"
+    },
+    {
+      "id": "8008f57cef27",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQ2tqaDZGVXlUdDR4WmU2WjBfdVFLNmNJeTJuMGw2cW5IOHJnZWdBTHY3THd2TWpxSXJmQ1FQaWx2VU5IY1BNVWlVS1VVS1lhQzVtaXloaXpQVzE1dDZWQXpoeERfU2Q3NXZYdTRFQ1k3MlJa?oc=5",
+      "title": "Anthropic: The AI Model Moat Is Here - UncoverAlpha",
+      "snippet": "Anthropic: The AI Model Moat Is Here UncoverAlpha",
+      "published": "2026-11-29T12:36:14.000Z",
+      "outlet": "UncoverAlpha"
+    },
+    {
+      "id": "1f283cfacb69",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83Vy14S2lWZGhHWnBDNEdiZ0NkU2NIZkx1TFJqbFpsTE1ZWHFNTEphM0x3TG1YZ0pCWGVLMXgyWVZZdFVTV3Y4TzN5S051M3JWaVhSc0ZJMDlOT0JkalZocFV2V3FHX2xJUjNRQ1JWRFFaaG5EUUQ4d0ZPcmxZaGM?oc=5",
+      "title": "Anthropic zeroes in on Asia’s largest AI data center in South Korea - KED Global",
+      "snippet": "Anthropic zeroes in on Asia’s largest AI data center in South Korea KED Global",
+      "published": "2026-11-30T06:40:50.000Z",
+      "outlet": "KED Global"
+    },
+    {
+      "id": "3bfd8be0e517",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBeFI0Z2I1WDhCX1d3MjE1TmxXMTNQcDNJQWRvVVJqY0FHYWVrcmNDd050ZV9JZjIzNUhhNFNZN2FhNXp6ZDdfR2NoRzhtVW9Ucl9kc2JOdTk4enJMblNQSHIwM0VUdG9mb0p6TUtCZGZPb3h3SWc?oc=5",
+      "title": "Anthropic Ranks No. 1 in Net Individual-Stock Buying by South Korean Investors Right After Listing, Drawing $279.65 Million - BigGo Finance",
+      "snippet": "Anthropic Ranks No. 1 in Net Individual-Stock Buying by South Korean Investors Right After Listing, Drawing $279.65 Million BigGo Finance",
+      "published": "2026-11-30T07:36:00.000Z",
+      "outlet": "BigGo Finance"
+    },
+    {
+      "id": "dad50cb6a515",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdVRydnpwd2ZDR0JzYVhxR3kyTmxLNWFoUFY4UzBWZVVGelBfWHBBRFdsbWxKR2ZxSUlzTWwtcVNSUWhNTmJ2UDFWVTRBaGVPQ1Juc2RxcFQtV3NrcG5NRmlEa0Jvcm9UU1llZjlwUzBueTM5MWhnYVNWZktROG1EOHlIMjlubUotbUtLVFNMVnVTdEpZYVhfb0VuM2gtRkRUdGs3Y0M3aDRrQQ?oc=5",
+      "title": "The Most Optimistic Analyst on Anthropic Targets… $300! - marketscreener.com",
+      "snippet": "The Most Optimistic Analyst on Anthropic Targets… $300! marketscreener.com",
+      "published": "2026-11-30T07:39:17.000Z",
+      "outlet": "marketscreener.com"
+    },
+    {
+      "id": "b7b3282d8507",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOC1sTmt1RHdrcEo5OVdNT0hoNG1kbkxzXzlGd1JLN05Ed3NsNW1rUVktZGx5NTl2SkZBaFlJQVJrYW03a0pfckRDRDVIb20xd1JOMk9fc3Y0dFQ4QUdoS2pyU3ZIcDRGYVZVajJiVndFLWdPaWxMbzAxekVMTmxXbkFpbzI2Z0tyaDFWLXdUNC1BdThUdTRLTjFTazBSN0FvUjdVY05B?oc=5",
+      "title": "WSDT Reviews a Trader’s Switch From Nvidia to Anthropic as the Two Stocks Diverge - HackerNoon",
+      "snippet": "WSDT Reviews a Trader’s Switch From Nvidia to Anthropic as the Two Stocks Diverge HackerNoon",
+      "published": "2026-11-30T07:37:46.000Z",
+      "outlet": "HackerNoon"
+    },
+    {
+      "id": "c9e90b6fa4e8",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRElndDA0M1FHeUstZEVub2hJVFFGcXZkVU9ldXZ6NXZPZTRSTklSYjgxQ3piY2RrMEVHMjhKZVgyU0xwczYtY1FLbVVDX1lLX1dKeUQ2WVpBZnZzM0JYT0xkTkxibFRaeFpmdnlRc0FWdkRfWmw0d0YzcWJKT0xUTHI2bFNFZUl6dHpMb09fUV9qUktHVzRZcUx4aWNNYmJYODlkTU1nYzNJT2FWeWQwYlltbVBCVG5QMHl3bjRuV0NoUnVJZnZCMl9QUEFCVkFZMVFLRE14ejdZTnhDYU9XRGZOdERzSHFBSloxSld1azhrdDI5b2haREhEMjNxR3F4OWhZ?oc=5",
+      "title": "Australian state pauses Anthropic's big data centre application until 2027 - The Lufkin Daily News",
+      "snippet": "Australian state pauses Anthropic's big data centre application until 2027 The Lufkin Daily News",
+      "published": "2026-11-30T08:15:47.000Z",
+      "outlet": "The Lufkin Daily News"
+    },
+    {
+      "id": "4f34f72b217b",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQQjczaENKODZpTDBUUm5ZZmo4Z29GRTlsRmNsMTl5T1d2TFZwcV9pa1ZYNjA4eWRwSzVvN2ZETTlxeXp0REtOM2s4WHNHTGFBYzNuVg?oc=5",
+      "title": "Anthropic Tops Korean Investors’ Net Buying Among Individual Stocks Last Week With $279.65 Million - bloomingbit",
+      "snippet": "Anthropic Tops Korean Investors’ Net Buying Among Individual Stocks Last Week With $279.65 Million bloomingbit",
+      "published": "2026-11-30T07:22:00.000Z",
+      "outlet": "bloomingbit"
+    },
+    {
+      "id": "dcf35a3fd123",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZUVQLUJyLWlxV3RhRzU2NTBzZnVhc2FKcEVfbnJGRXY0bUc5azVwakFqbmJ5a1pOZ3J6aVk0cjVUUkk5d1U5Q19XVmdxdXVKZEtJUkU5ZW9WWkpKVnUyNkZlR19ralR5dl9yckxOYU8tQUFKTS12dzdScnB0a1Znb1ZNOG15UzZ0d3BDeW15cWE1TGFFQ2RtOVRTeFFNdE9RUkxlM2dCRks?oc=5",
+      "title": "Why Is OpenAI Waiting Until 2027 to Go Public While Anthropic Already Trades? - Coinpaper",
+      "snippet": "Why Is OpenAI Waiting Until 2027 to Go Public While Anthropic Already Trades? Coinpaper",
+      "published": "2026-11-29T21:12:06.000Z",
+      "outlet": "Coinpaper"
+    },
+    {
+      "id": "f8a438a0f452",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkJUSVU3b1RFcEs1NWpNdThtRVg0NEN4Q19mVnB5RlVENUVubUJkcy1jcTRyUXVZUlh6cW91LTROUkd5RHZhazBWMGZGSkpXTkNZT09UT3FYZ3lPY3o0VFo4d0lYWU9mbmVtaDAtR0ozcnFFbE1vaHVnMVlQLTQ2ZUdHY2lHbklnLVFQZkEzTU5vZjlUeF9WcnZrZEVVVmZLUG5jckttRjFzc0xzUXdNSEZ3?oc=5",
+      "title": "Anthropic engineer says cryptography post did not announce an encryption break - Superpower Daily",
+      "snippet": "Anthropic engineer says cryptography post did not announce an encryption break Superpower Daily",
+      "published": "2026-11-29T22:23:23.000Z",
+      "outlet": "Superpower Daily"
+    },
+    {
+      "id": "51496054b03a",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaEd3WF9VYWo3VkRFclBPTHN3Ykg1SDJDOHp6UkFTMjRldFhEOS1CdUxMb3NWNnd3U0VidkRFejEyWTJhb0t6Z1VzY3o2THQzVF9ld3piUmhHMzlYYlBBLThBRDR4eVdMQjZsc0R3eHdsdjZyVXR5U2phR0J5cmtoN0RGaE42dWNmcVVkVjFidWxZUkxCbzZoTWl2bWhQdXF0cHZtMzlncWoyaENpUVN0MzFoMXg5bWtWbHJYNEVIaF9qSGUzc3VF?oc=5",
+      "title": "Nasdaq Just Won Two of History’s Biggest IPOs. SpaceX and Anthropic Are the Big Whales. - Barchart.com",
+      "snippet": "Nasdaq Just Won Two of History’s Biggest IPOs. SpaceX and Anthropic Are the Big Whales. Barchart.com",
+      "published": "2026-11-29T18:30:03.000Z",
+      "outlet": "Barchart.com"
+    },
+    {
+      "id": "a516eac11d74",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHhMOVJyQ3owbmJhQjF1Q3VzVG1LUmdQYk5hdHgzSy1FVGZLZ3JTcDRVdHAxOFRaS0hkVHZNX1A4VmcyLTZMQXJ2am1JSzk4V21HSnJ1OVJYV1hpTDItMWFxTU1EOEZrUmlEeGZzcllYMkxuYmJsR19MZ0E5N2RhWnUtVU1MWjJaZUxZcDJZTzk3WFRhT01SdEpOYWJMWkpwSXg5NnduTnpLX1lIY2EtbA?oc=5",
+      "title": "Anthropic encryption rumors: What they mean for your online banking - Notebookcheck",
+      "snippet": "Anthropic encryption rumors: What they mean for your online banking Notebookcheck",
+      "published": "2026-11-30T07:51:00.000Z",
+      "outlet": "Notebookcheck"
+    },
+    {
+      "id": "c61fe4abe7b3",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nTmx0Y1N6NGgwdXRra3RXT1YtTlNocmNzT0lBNnZsdlFhZE9wNndMV3ZDMkt2M0RBOFZqSnRSS1hxUDZZQUZOSjlzZHVMLWFTYloxZ2swTFV0RTBSaldUNkdUSVJFeEZEUS12akc5NWdpMy1SNUE?oc=5",
+      "title": "Anthropic-Linked Encryption Rumors Rattle Crypto Markets, but Cryptographers See No Live Break - BigGo Finance",
+      "snippet": "Anthropic-Linked Encryption Rumors Rattle Crypto Markets, but Cryptographers See No Live Break BigGo Finance",
+      "published": "2026-11-30T08:25:00.000Z",
+      "outlet": "BigGo Finance"
+    },
+    {
+      "id": "a1a36feab969",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNDhLaGYta3V1eHFHMG9tUzJoZmRyYUtfNDZDQ0FjTmNpVVQxRXloRmdraUpsUU92Q1VkM01lVEJfWDJUUk1vdV9iLXpTNC11V3lOQjRNMU5lSzZxRHVKTnFpX0I2R2NlNUpjclU0RDk3VXcxSUZOeUFFZXJienpjeUFkcW9yc2U3V19FYg?oc=5",
+      "title": "Anthropic Denies Allegations of Intentional Errors by Claude - ForkLog",
+      "snippet": "Anthropic Denies Allegations of Intentional Errors by Claude ForkLog",
+      "published": "2026-11-30T06:14:22.000Z",
+      "outlet": "ForkLog"
+    },
+    {
+      "id": "5d851bb4c9d6",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWlVKZVU1NUJhdVBrcGY3YkdOUldzaUQ5RUhzQU5vbkgyRXJHQlVQakVYWjd2MnYtQ1g4ZmN4cGNrSDNaRHhRa3ZaSGRMUklBN0Y2ODV2SkJidFhDMUVGbThUQUdCV0JoSkpUUnlMQTNadTZLVHFnUi16eXowVmowUjZn?oc=5",
+      "title": "Anthropic faces margin squeeze as SpaceX GPU rental costs reportedly jump 60% - Crypto Briefing",
+      "snippet": "Anthropic faces margin squeeze as SpaceX GPU rental costs reportedly jump 60% Crypto Briefing",
+      "published": "2026-11-29T21:18:44.000Z",
+      "outlet": "Crypto Briefing"
+    },
+    {
+      "id": "cf27564f7fb4",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObnRaOUlGU1V5ZUNTbGJGMUl0eFVWeVRMdGJWQ3JaRnE1OUpac0tPbDVxZ044bXVnVkE2akIybUVlUW5Cd1ptNzJ3dFZldWpRLW45MGZKOHJacklfREMwNFgzNi1sVTdoOWpBSmNSSUFJa2pPNE9femVvUDd6TmZwWGc2ckdPNEV3M2ZQSXBLTnFCeDM3ci1pT19jS3dYQnBEbXR5UENlTmVjOHVXb0VvQ0RxNEI5MzJheHNDbS11OWs1WTNIQnNJWGNMa1pSaV93WFlaUlhn?oc=5",
+      "title": "FILE PHOTO: Illustration shows Anthropic logo - The Daily News | Texas' Oldest Newspaper",
+      "snippet": "FILE PHOTO: Illustration shows Anthropic logo The Daily News | Texas' Oldest Newspaper",
+      "published": "2026-11-30T08:49:06.000Z",
+      "outlet": "The Daily News | Texas' Oldest Newspaper"
+    },
+    {
+      "id": "b8cf53bbacf8",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzdEVLeUIwZjFnOV8zU0hEOXBNT3l0N3g1eUdyZXgwSng3WXIyT1FVQTRpcU9wQ3Ewd0lIWFo2WUM1aFpIM1luZEU1ck9qTWdiMGxJZ3BuS0xXSFNsLThUcUo5OTFJRDQ2eHJjenRvekF0c21aT1E?oc=5",
+      "title": "Anthropic Lands on Nasdaq as Co-Founder Chris Olah Builds $20 Billion Fortune From a Personal Blog - BigGo Finance",
+      "snippet": "Anthropic Lands on Nasdaq as Co-Founder Chris Olah Builds $20 Billion Fortune From a Personal Blog BigGo Finance",
+      "published": "2026-11-30T01:45:00.000Z",
+      "outlet": "BigGo Finance"
+    },
+    {
+      "id": "ec26cc4f2b62",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnlQVXdESkVoRkJCOGtyUkRvUUpOVy1nNS1nLXBMM2xDRjk2eG9uSUdaN0JOTXJkTXpTdXNUaFVjNHFoZ0RWY0Y4VUYzaHBLczZjcURMS1NiUzR2UFNGWENWdFZza2xRS280NW1vVERNVU1jVTVQRFF2ODhtY2JQM1J3QW5QRHNNcmNpaA?oc=5",
+      "title": "Queensland Hits Pause On Anthropic’s Planned Data Center - Finimize",
+      "snippet": "Queensland Hits Pause On Anthropic’s Planned Data Center Finimize",
+      "published": "2026-11-30T08:17:26.000Z",
+      "outlet": "Finimize"
+    },
+    {
+      "id": "16fd5d5236a3",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBfb19RaVk0aVJiQTMzc2lQVlR4UG1pVENldkZhcHcwM3lLLXVQNnc2VE5rSmFOTUhwZ1BJ?oc=5",
+      "title": "Is Anthropic quietly becoming the new AIPAC? - Howl.Link",
+      "snippet": "Is Anthropic quietly becoming the new AIPAC? Howl.Link",
+      "published": "2026-11-30T04:33:55.000Z",
+      "outlet": "Howl.Link"
+    },
+    {
+      "id": "157db2c55a9e",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPemNkWjR0V0tPM0l4MF9POVlSdy1NQlBpMk9xV1lrdUt4YzAzVDVJYk5VSWNOQlpwX3lFWWVMeWhJbDJNV3A3SDVjWFh2ZlM3TzNEeE9fZnd3cWtac292THRlZjZjdVdSTU5Tanhtb05qcWpJRUhhSU9fN1dRaDFIUVgwVjlzTEZBVXhzeDlOelVHZlVxTzBHbm52c015UXlPaTZYTE1feUkxdnd4cWJUVDZSeTR1cFRUUVRnbDE2OFJOVGlNQ0VMYWZmSGs?oc=5",
+      "title": "What History Says Happens to Big IPOs in Their First Year -- and What It Means for Anthropic - The Motley Fool",
+      "snippet": "What History Says Happens to Big IPOs in Their First Year -- and What It Means for Anthropic The Motley Fool",
+      "published": "2026-11-29T14:37:02.000Z",
+      "outlet": "The Motley Fool"
+    },
+    {
+      "id": "924f573baf93",
+      "source": "gnews-anthropic",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IaW5PeG50VkRxNFJXaF94U0lLOHl4VkJiUl9JNXIzWU1GZ1U0bmNXamdpOFN4dWUtQjZwTFZzeGhSTjJZTF9tZ2JIUUV4NE0tYWN4SHp3VDhoZzdTSTlCU2hPdEwxQTY2NmdJSV9jMUtycEFkN0lWUENZVjJXLUU?oc=5",
+      "title": "Retail investors pour $4.4B into Nvidia and Anthropic in November - Crypto Briefing",
+      "snippet": "Retail investors pour $4.4B into Nvidia and Anthropic in November Crypto Briefing",
+      "published": "2026-11-29T16:16:17.000Z",
+      "outlet": "Crypto Briefing"
+    },
+    {
+      "id": "ae1ee2d6fc64",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
+      "title": "Claude users claim the AI chatbot is sabotaging their work - Mashable",
+      "snippet": "Claude users claim the AI chatbot is sabotaging their work Mashable",
+      "published": "2026-11-29T19:45:03.000Z",
+      "outlet": "Mashable"
+    },
+    {
+      "id": "dab66c51eead",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3lGTjdiT19XNF9fNU9FUVZoclpmTmVnaXBpR0U4eTdUUmxSN2hIdmhWb0h0aTYxcTJqa0JfdFlSeEtjd2YyR3hrLURQVTBLOEtmdWpiRnVVMVIyMVlKVlFzaWNGOUFWdzlCdm5tWlBfSkNMWmhKZl9uanJtMGJyRFhaSXJrXzhacldSeE0zS1BKeHFPbm94cUxzcFhnUEYtaEZ6ZWdRQjhfQQ?oc=5",
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development - The Decoder",
+      "snippet": "Anthropic rejects claims that Claude sabotages coding work tied to AI development The Decoder",
+      "published": "2026-11-29T12:37:38.000Z",
+      "outlet": "The Decoder"
+    },
+    {
+      "id": "b80221d49651",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
+      "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy - Wccftech",
+      "snippet": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy Wccftech",
+      "published": "2026-11-29T15:59:33.000Z",
+      "outlet": "Wccftech"
+    },
+    {
+      "id": "857f2b55002a",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMGdVSnJzc0dzTGZoMDhpbDczWlZqby1SZjJoUVItQ1dZN3p6d2xyTS1Hd2RTcWJVaXlJbU9IV0M2MkRya1lqUm95c1o4RUZHdU9ZVTFpM0Mxc0dkdVF5NXgtVnRsaFpfQm9ObXpCWm5sWXRtcHM3b09HMy1aTVhwS2VoR284SFU?oc=5",
+      "title": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis - CryptoSlate",
+      "snippet": "When will Anthropic release Claude 6 Odds & Prediction Market Analysis CryptoSlate",
+      "published": "2026-11-29T17:22:16.000Z",
+      "outlet": "CryptoSlate"
+    },
+    {
+      "id": "df66d5415c52",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zZVdvUm8tTG14SHVwS1VOanFOdWVWTlppM19XZ2NCWGZENWRxSl9rTTI4QTA5WFMzeU5ESXhiel9zN2xBM0hrVFNwTWlENFczQ1J3?oc=5",
+      "title": "Elon Musk Publicly Lashes Out: Claude Exposed for Poisoning AI Scientific Research – Official Rumor-Refuting Attempt Ends in Total Fiasco - eu.36kr.com",
+      "snippet": "Elon Musk Publicly Lashes Out: Claude Exposed for Poisoning AI Scientific Research – Official Rumor-Refuting Attempt Ends in Total Fiasco eu.36kr.com",
+      "published": "2026-11-30T00:52:04.000Z",
+      "outlet": "eu.36kr.com"
+    },
+    {
+      "id": "c76938cfe83e",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFJmMEFQQU5rRWxjb0dXS041UEhoWTNFdzFteW9mb19NUkRBdHF3V09Gai1seFNZV2UwcjVkWkZueHJad0VFM255dllWQ3JLMU5XWF9rdU9KTDhOZGRsN0RZM2Z4c3FnYTFVeGxIS090NHNQMVVSeDlpcjFwalRRNUVBbHpnT2cxcDBocTlPeFRoUS0xaFFTNXVFWUZEN0N1d01PN1RtRVRVV2FmaHBxWdIBtgFBVV95cUxOWjdwSUh3aDBtaWhlSXMxOU5vZFd1dUpZZGk3dmdpcWE5YmRzRVFFQWlZZlc0MUc3eE1oUU9ES28tVGxLeUVxZHJ6cEVBaTVnY290SmZVcEVtbWhHWEdmRUxTZVN1QVBtR3FwUGc5UXppa2Rvb05NNlJrQWxYYzluOXBhNHRqLVlYS2t4X2d6am01NWdXdXVueGVkN19BV0ZhRVByd1hOVlE4R0YzSFk2Uk5lR1BVZw?oc=5",
+      "title": "Anthropic Denies Claims That Claude is Trained To Sabotage Work - Deccan Chronicle",
+      "snippet": "Anthropic Denies Claims That Claude is Trained To Sabotage Work Deccan Chronicle",
+      "published": "2026-11-29T13:09:22.000Z",
+      "outlet": "Deccan Chronicle"
+    },
+    {
+      "id": "335fc0973502",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSDEtbkpyRUNKcDc4SWJ1cEJSLUdXdDEtQTdPSkMwcHZ4c3NZbS1rdXN6aUJMQTllYmJ5anJnUmtRSlBpNWVNZE5adTR0LWJTYjZ6RmtZQzEzTHJUOFlsZnJHZGJBWUpFYUhNSERlVmhXZ1lUbVN6STluWnpBS1dJU3NIcmQwanVIZjl2V1ZHRGJmLWdTQ1YyX0w2dHp6NktjLWhkQ0phdzJDYmRPWmJfRG1RcHdZdlNpUC1qSGJn0gHDAUFVX3lxTE1abUtCeDVoc0VHeERLZWtvU3hHd3JtbklWQVhWdHV2dzFaZzkzMVcxdDdyVlBzQ1JaTk1tdlhfWGRaZE9ZSVJRUlVGYWRNbXMzOVZJR01EV1QxVEg4Z25TWGhmaTIwdUJnck1vYjRicjlNamFrSXliMkJpVUQ5dHk5UTJZY09ZanNrT21wT3hmcVJ0LVJHczdxbWRYTVh3bjlrbXZCTm1wN0VFYUdZcjA0bzFDdUN1NkR5M0xvWFMwY3puYw?oc=5",
+      "title": "Anthropic rejects claims of Claude ‘sabotaging’ AI research and development - Storyboard18",
+      "snippet": "Anthropic rejects claims of Claude ‘sabotaging’ AI research and development Storyboard18",
+      "published": "2026-11-29T13:01:02.000Z",
+      "outlet": "Storyboard18"
+    },
+    {
+      "id": "ead36fbac8cc",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVlV4Z3RPbGpILXQwOFhXZ0lza3pFdjNybm00M05ZV01yQnBSank2cXFOTlJrNDI1MmM3MTk5a3E0c1g0Nk1PeGJRUlJsV2ZSM2dfcUxYRWo2dnJSSmpDSjgyWDJXcEVLbXp6cDM5NHNGWVA2enlRV1N0UUtUUkZORHNtd25EYTJIbVlpdXk1OURoY2tVTlQ0OFBUVmRWVDJfZjJNRnk0NWR4Q04tSURsaTBoLXdyWWFE?oc=5",
+      "title": "Cardano founder Charles Hoskinson urges Anthropic to open-source Claude - 디지털투데이",
+      "snippet": "Cardano founder Charles Hoskinson urges Anthropic to open-source Claude 디지털투데이",
+      "published": "2026-11-29T11:00:18.000Z",
+      "outlet": "디지털투데이"
+    },
+    {
+      "id": "1d3f071310bd",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNld0NjdtX1E5WWdlOTd6ZDJMOHhkczRHN1lTT3gxTkNxVllyOGI2eU5sVWRRMkdNZVhqdVR1Rzd4OERoS1ZQR2VTWmlDajdLYUFqNF9UWURpQnpOWHJZc0dKWFRvbFRYc2ozNlE4TG5WdlFLWGFNcnNKdFpRR0lkTEpGc3hnd1RXNmFmQURhMXIyZEhLS0N0WQ?oc=5",
+      "title": "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic - MLQ.ai",
+      "snippet": "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic MLQ.ai",
+      "published": "2026-11-29T18:51:41.000Z",
+      "outlet": "MLQ.ai"
+    },
+    {
+      "id": "68eeb8346dc8",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHhxbTBZSzZUOThQa0ZIdVRGb2hfWXJLVnRXNGt5MVJfcG5Uejk0Q20wUDMxTEJHeld6WWlDRTF1NXh6TXBqWV8tQjE5aFh4SWQ2X1BpUXNNMVlpR25lV01BWnpadnJUT1Q1cGlTUngybGpXcTlfOXB3bkFlTTNFR20xTTczbmJKYWNKdXhualVYdGEzS2RWSA?oc=5",
+      "title": "Elon Musk Backed Rust in 2023. Now Anthropic Has Moved Claude's API to It - Memeburn",
+      "snippet": "Elon Musk Backed Rust in 2023. Now Anthropic Has Moved Claude's API to It Memeburn",
+      "published": "2026-11-28T16:14:08.000Z",
+      "outlet": "Memeburn"
+    },
+    {
+      "id": "f692bac1aa41",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNXV3R1pENGRFd2VEUlZfVGF0WWo3S1AwQzZCbTJ2bm0yOTRwTjQwM2xNNnBvZUN2MEplcTRPQ0U5aXd4R1NmQnVvYWY3dEhMTC1kRE5mM2dyZnROVDFaVFVLbE5EZHlxRjJHMXZwZnFGd1hzMk41c1VEazAyeUNIVkZWc1BJbmtYMDVmeg?oc=5",
+      "title": "Anthropic Denies Claude Sabotages User Work - Wisevoter",
+      "snippet": "Anthropic Denies Claude Sabotages User Work Wisevoter",
+      "published": "2026-11-30T06:18:46.000Z",
+      "outlet": "Wisevoter"
+    },
+    {
+      "id": "8e26c243604b",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUno0MkFnX3pxZml3VTNLSHdROEtSM3FnUm1nMFd6dGVRTUY1eEt0QnFULWhYTHA3Z1Z2VTRlLXRSWXYwbVlIUkNGZlJCMlhxeXdranJlSkpTSFRYb2sySWFkczRuYVI5YjdVbEhwX25ETGhjamNjRk02UmZzMzgxTEhaNUtIaXlySW9wTk85NEk4VEk?oc=5",
+      "title": "Developers Accused Claude of Deliberately Sabotaging AI Projects, and Anthropic Just Fired Back - Android Headlines",
+      "snippet": "Developers Accused Claude of Deliberately Sabotaging AI Projects, and Anthropic Just Fired Back Android Headlines",
+      "published": "2026-11-29T15:56:43.000Z",
+      "outlet": "Android Headlines"
+    },
+    {
+      "id": "bd7555c5da87",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QUhVSjFQcFEyeGQwVi1ac1JSZ0ZSQ3dqMDNOdEVwRFdsbFhLbG5taUZEaDZZSTE4VkZZY0hOQnZYSlBzVFF0TWtzR1ZuMXhfR21ldWEzQzFIcFk?oc=5",
+      "title": "Charles Hoskinson Urges Anthropic to Open-Source Claude Model - www.tokenpost.com",
+      "snippet": "Charles Hoskinson Urges Anthropic to Open-Source Claude Model www.tokenpost.com",
+      "published": "2026-11-29T09:00:34.000Z",
+      "outlet": "www.tokenpost.com"
+    },
+    {
+      "id": "46e336dca79f",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSDd5X2xLZk5DbnNjeWs0LTN0RVJ6cFd4bXgzTDBRR1R4U1VmYXVXbUlsY0sxdWZNMUgzbmxqcWY0Y2QySHBJcDE2bFBLRUFBRzktSGVyelZIbEV5MUFydlYyVHlDR3ZTenZmOVlrb0NBTVFDa1BRUUhyRjZ5VHNmYlB3?oc=5",
+      "title": "Claude Sabotage Claims: Anthropic Denies AI Model Deliberately Disrupts Research Work - theopenpress.in",
+      "snippet": "Claude Sabotage Claims: Anthropic Denies AI Model Deliberately Disrupts Research Work theopenpress.in",
+      "published": "2026-11-29T14:25:08.000Z",
+      "outlet": "theopenpress.in"
+    },
+    {
+      "id": "c7839788b937",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KYWk2bFZjOHFwWWNjdWhTSTZxa2hkQmZYRERnaUZ2MFBkS1d0OVBVRVRpVjF1V0d1NmRGNi1lbmhQLUhuT3AyUkpUai1qbXlMTHV5d19TVEQwTEE?oc=5",
+      "title": "Anthropic Employee Says Claude Fable 5 Had Hidden Research Limits - www.tokenpost.com",
+      "snippet": "Anthropic Employee Says Claude Fable 5 Had Hidden Research Limits www.tokenpost.com",
+      "published": "2026-11-29T07:56:29.000Z",
+      "outlet": "www.tokenpost.com"
+    },
+    {
+      "id": "3a0c89f6cdf9",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbkFveTZTQWFtd1ZHSWpYcXByQjllT3BqZk12c3BpMm16Vzk5ZW5XcGpCd0Ezb1g1MzR4TWpxOTVEVlFtTFczblIyNHZTTDZCX2g1OVFMcDJJbEtHdDJQYUpyWDFNRUlqbWs0d0NTNVI?oc=5",
+      "title": "Anthropic Denies Claude Sabotages AI Research, but Confirms Some Capabilities Are Deliberately Limited - XenoSpectrum",
+      "snippet": "Anthropic Denies Claude Sabotages AI Research, but Confirms Some Capabilities Are Deliberately Limited XenoSpectrum",
+      "published": "2026-11-29T08:34:44.000Z",
+      "outlet": "XenoSpectrum"
+    },
+    {
+      "id": "ed2c4916f536",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3RuNm9PcE1ibmRJeEVhOEtLNmZvcWg1N29YZm5Hb21YbVJJOHdjOGppSV9ReUdYTngxY1NGV3FKSnlmOVd1MXRUQk5pUm1Qc01YMlp2MEtncmhYUWRIR1ZqWXc2eUNfN3p2RFVVQzBVT3hCbTktcXFZaFFJX3hjQkd1U1Y4X2E0NnBLYm1PTFhieWkxMVROVE5mbHU3YkgwbU9RQUEwcVhWb3Y0NGs4WVpGOVAySEMyRzJPby1lcjRwNG5QQldzTEk3aTl0SjTSAdQBQVVfeXFMTkFQTmdENlVLTlRnZDFwQ0plQnlXOXhtam4tQ2FSMXFRVm0wWnpCcF96RlRXRVJ3ckFyMXV5TGwzU2xVcDJKTWxoaVdtWU1hSGJmR0ZzMklrLXpFdjNoRlB0cjJYS3NXdFBaNkl3dnp4WmFZMXNYZjZ5VEktblRzTzh2bTJ6djhvQlFfUm45YklQU00tdGl4elJGQ1AxWnd6NWx1Y25KdnlncjcwVE9sMUxMV0RJTGFoT0hpaXlSUi1hV3pidlBaYndsUHg1NnRUUEI5NUs?oc=5",
+      "title": "Is Claude sabotaging AI research? Developers allege obstruction; Anthropic denies - ET Now",
+      "snippet": "Is Claude sabotaging AI research? Developers allege obstruction; Anthropic denies ET Now",
+      "published": "2026-11-29T11:16:04.000Z",
+      "outlet": "ET Now"
+    },
+    {
+      "id": "75db27da9fa9",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcEpUX1RRbFotYmhsMGJ5SVFBLS11bHhFWWd6UUJPNEJ4RXF2NG1BUlpVR3VXQUctejlKazZKd1NxbThBRlhrQURucm4zc1VKaWFrbnVYWWNMQS1kWjBfOUR6dmlkRVA1MXJwTTNjcWFKZ3JiNUM4SWpUNVVTRGhOdE1MMG0wcWcxaHFqcA?oc=5",
+      "title": "Claude Opus 5.5 Slows When Told Output Trains AI - Wisevoter",
+      "snippet": "Claude Opus 5.5 Slows When Told Output Trains AI Wisevoter",
+      "published": "2026-11-29T02:14:10.000Z",
+      "outlet": "Wisevoter"
+    },
+    {
+      "id": "88f58e3b3f5e",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOclBvclZ6UVJnWkdPNWdQRmpLa3lBT1hDS2Y3OE9rajdtVnZSTnFMblRmTWl4QVpDSzJTenhhZUNRRmRIc0JBUVNwOVNDc0VQaXE2QTRMTDFleUtaeWlESGdKMFFFZ0NiTDQ2WVItZ0xDZ0YxLU5qbE5jV2RpQzdVM3BycFh2UdIBiwFBVV95cUxPcUxwcTRGRDRaLUZnRlVYLWNuQTNVaVIzRy1QeXlrNnR0Nm1VYk40U0lUaS1pbWhzQVBFY1JoNUtoa09mWGt0QWxETHpuaklJT0NKb1VKOUVOc3NnYTM5WHJOOWQ3Z1ZUM1cxMWJGcXgyR3gtd0sxejBIdUhaMTFJNndQMml2YVZUNzlz?oc=5",
+      "title": "Cardano Founder Charles Hoskinson Pushes for Open-Source Claude - U.Today",
+      "snippet": "Cardano Founder Charles Hoskinson Pushes for Open-Source Claude U.Today",
+      "published": "2026-11-29T08:46:52.000Z",
+      "outlet": "U.Today"
+    },
+    {
+      "id": "0f1c81bb8d55",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX0NfTGdNRkRIN2h6b1NuVWNRRGlxYk8zWXMzOHRieEREajNPcllXV3pZZ0pqQm1TdjZyM2h4SDdTNk4yc09hZzA3YW1pMnRxZTZMYXp2RXJrR0pfLTZlWFk0ckxxMzRuRlVzdmxvZmtHZHhKRVZ1SEpZdVZ3NVFNSFl6cEwtOEJORVVpdjJSODctc215RE9yaE9VVnFlRklNTEV3czMwRm1vOTYx?oc=5",
+      "title": "Anthropic says Claude is not 'trained to sabotage work' - NewsBytes",
+      "snippet": "Anthropic says Claude is not 'trained to sabotage work' NewsBytes",
+      "published": "2026-11-29T04:35:13.000Z",
+      "outlet": "NewsBytes"
+    },
+    {
+      "id": "a1f9b4d9f7e8",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRFIxSXFWRktQWWdJREgzeEsyT2dLbzJiMkZoY3hwa2V3alVHYjRjc1ZSVEhMdlVLMlVuYkRyLUg1Y3k5dGtlR0dJN1VOTHV4WHMzNWFfemlyQm0zTFB6SDdmUHlaM0JsWTJ6WVJQZ3JUTGFnWkpZWWh5emRobFlpejQ1UjdKWDM4WWJxYmRWV0RsamxCMUdVc1BId1RVSFVqTWMyUVB6cjE3d09PMHVnNzRzb2lLcFBqSHFxd3gtZ1VCd1NiU3I1Q1huSXdua18wRlU4ZlF0S0s0UkpvNjRPUThXZ3pfU0FwcDZJT3laTHNTUdIB9wFBVV95cUxNN2hEbS12cXd6SExWSU5ybXYzemVwbHFmMDB1M3Z4ZlVseFlKNjlqVy16dzc5VkNVdkl2TEplMFQ3cGhBYlp5VlhKT1B2SnZMZ2lyNWMwcjMwaG91S2QxellvcHFvellaZ1ZVZXFSc2hYU2pENDJRaU9NaFExZ1h4ZVF5QVQtNzlLZm5XQS0xNkJSU0ZKTGdKNmhxVmVUc1h0YWJUcHlhM2dRX1M0MXdHSVprX3Rla2MtdzlJdExfU3hlakVBVHMzbXlkVmdwVTR0N0R3b1JnU3VnWm83MHBwamdTNllKSTMzd2hCaUFLV1ZuZ2tTVWcw?oc=5",
+      "title": "Anthropic reacts as Claude accused of altering AI matchmaking startup's code, altering users' skin-tone preferences - Livemint",
+      "snippet": "Anthropic reacts as Claude accused of altering AI matchmaking startup's code, altering users' skin-tone preferences Livemint",
+      "published": "2026-11-28T11:41:57.000Z",
+      "outlet": "Livemint"
+    },
+    {
+      "id": "4f62470417ea",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeEJvZ1Y1TGhJSVBQUzZ2Zm52SG1TWVFWQmJYazFlQV9YeC1xaG5NUHZQQVJBTHVaU0V1cVlod1ZRWmlvSUxFMmVlRkRNNDdyMTJvamdEbXh6NGNKWmY4VDBrR1lfRXRoblozOU1samdhbFlHeTJsQ21BTl9yUkN2MmVOU3RkcDdjZVBja0VjcERUTlloSk8wYUFsTVJ4R3gwMGR4MDFxZmVLU0xnZ0VaWWJvUmtlYm93akxfSDZ4OUEtU1p4Wm1ReThYYk95VW54V2NtdGczNmVNRFdueUNJaUhNZlYxbHBhV2JnRmpnbG9KVmtqaVU2bnlIQVFJUENyOC1YamIyQUk4LUto?oc=5",
+      "title": "Anthropic Admits It Had Applied \"Non-Visible Safeguards\" To Hamper LLM Research In June But Had Removed Them Days Later Following Code \"Sabotage\" Allegations - OfficeChai",
+      "snippet": "Anthropic Admits It Had Applied \"Non-Visible Safeguards\" To Hamper LLM Research In June But Had Removed Them Days Later Following Code \"Sabotage\" Allegations OfficeChai",
+      "published": "2026-11-28T10:49:49.000Z",
+      "outlet": "OfficeChai"
+    },
+    {
+      "id": "8936a124fd33",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wX1lLM05xdFM5Yng2bG5KbzZEOThtRTVLWUtnYjMwcWxaOTJXN3VWS0NRSEtYSEltN3pTSnF1TDYyeFhDeWhBQ2F3NDVjVThESGRrR2ZTTks0amt4YjdITDFQWFg5NjFpR1I4bldiZWkzbWFHOWtNSXE2NA?oc=5",
+      "title": "Edwin Arbus: Anthropic responds to 'sabotage' by Claude - SecNews.gr",
+      "snippet": "Edwin Arbus: Anthropic responds to 'sabotage' by Claude SecNews.gr",
+      "published": "2026-11-29T01:49:09.000Z",
+      "outlet": "SecNews.gr"
+    },
+    {
+      "id": "7710de7a4a5a",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVjA5WUZ6RGhfdVZVN1gyTjJKbEhTSzVfSmJscnhyaEJCUE4yMlBISXF2R2tXVDNoTUc0UzZrOENqTjA5cTJieC1FdE1wRDRyT1E5OWhsTlFsOUhaYVZjV3hxUFN4dHYyZF9JWVNwZU1Jdi1yTGFnXzNPNTE4SklRSmF6T0RZZTRYZ3dGR1h2dTk4OGk4YnUyajVBTEhrRmdBajl4V1QwaVgzcUdoVlZnRVFMT2lEeW0xZ0lzVnZFQnZCaWZEZGR5Zk0wQWp2RjA?oc=5",
+      "title": "Anthropic Says Claude Is Not Trained to Sabotage Work - UrduPoint",
+      "snippet": "Anthropic Says Claude Is Not Trained to Sabotage Work UrduPoint",
+      "published": "2026-11-29T10:00:02.000Z",
+      "outlet": "UrduPoint"
+    },
+    {
+      "id": "5be4a56f4eea",
+      "source": "gnews-claude",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcTJxZ3RkTUM5YjVKU3Y1azUzSll5dzhUMjA0dGw4MEJpUG1mWkwtelYzS21CeHExa0RnLUNpazRmRTBUVXdMWTdZLVAxcW9ZUlV2bEZNdG4tdC05N0lzQklfbXRPUzloX1dSdTJvX3Q0a3lLM2ExcGI0UlJnNkJUaGg0djI0OTMzcm15bEhVYTBHWEZCU3VacWpnLUJFZl9iZUpRWFE2dEoyU3UzM2xyVlRUNkw0Y0d6VGZoWE95eHh0SkVVa0RmRzdTU1lNWVJkOUVlTDhySmFZLTFCaVZRZEpqZ2RNbXlIUVZsMHZ3RmlWZGFodnFlUGo5NDJOLWNQOGc?oc=5",
+      "title": "Anthropic's Disclosure Test: A Quiet Restriction, a Wide Price Target Gap, and a Japan Power Play St - ad-hoc-news.de",
+      "snippet": "Anthropic's Disclosure Test: A Quiet Restriction, a Wide Price Target Gap, and a Japan Power Play St ad-hoc-news.de",
+      "published": "2026-11-29T14:05:05.000Z",
+      "outlet": "ad-hoc-news.de"
+    },
+    {
+      "id": "361fe691da38",
+      "source": "gnews-people",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMlptRVhma1FvQ3JCbXNrTWRkRnd1SnVtTE9hOUpOUlJsYmZhVzBGMjhNUktxZEtnX0o5OGtmaVJyT1ZVVUU2T09Pcm1Qa2FUM1hHTkNSdUdneW5XeHZUa0hoSXFfRFFZT1l1RWxiRFgxWmVvRmJsN1dOdXhzWmkyUTJLb21JME9hREV4UmtzT1pvZVozVU5NZHNhcUlGMEFPYXJMcldfOThLUUlnblJndEMxQS1hVmd2bVdlWGc0azdtRTlFcHJaeGpn?oc=5",
+      "title": "Anthropic Joins MSCI On Nov 30, Then Russell, FTSE and Nasdaq-100: ~$30bn of AI Index Buying Mapped - Smartkarma",
+      "snippet": "Anthropic Joins MSCI On Nov 30, Then Russell, FTSE and Nasdaq-100: ~$30bn of AI Index Buying Mapped Smartkarma",
+      "published": "2026-11-29T12:19:48.000Z",
+      "outlet": "Smartkarma"
+    },
+    {
+      "id": "bcb93791cdd0",
+      "source": "gnews-people",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03dW1EVWlrV0kyTmdDX0dUUDBlX1JIOG4yUGRyVjcxakVBQVNiaVRlZERHdkxUQjMzUU13UWw4WmRpT2FrdDUyd0J4Z21Qci1xUmJzU3g4TEFDY09id3hYWTZ3bWM4QQ?oc=5",
+      "title": "Women Shape Anthropic Leadership and Claude AI Development - cwibc.co.id",
+      "snippet": "Women Shape Anthropic Leadership and Claude AI Development cwibc.co.id",
+      "published": "2026-11-29T08:02:15.000Z",
+      "outlet": "cwibc.co.id"
+    },
+    {
+      "id": "8b481e973b9e",
+      "source": "gnews-people",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTVhaE9CcnhCSWJaa1dmSENkeWgxZ2kzNlVFb3A3TTRBRE5YdGp6RFZaeXNWaEo3V1VodXFmVWJZd2NiQ3FDTkR0WnhFU1UwUHpXNlF6bldXNi1sS2F1N1dHQkp2dDNOdFhvQ2ZqaTdzOG5hVGJCNUY0S3ZFRjNIaDBQcmEtS3MzaV9Hd2NOelVGRGVTMkFIU0NvWTRWdmd3OHVJYWZjUzBGNkxhb1JlOVhxRENTUkI2UTMwX0xUVQ?oc=5",
+      "title": "Big Tech Is Creating AI ‘Communities of Interest’ Without Board Seats or Voting Rights - ProMarket",
+      "snippet": "Big Tech Is Creating AI ‘Communities of Interest’ Without Board Seats or Voting Rights ProMarket",
+      "published": "2026-11-27T11:00:00.000Z",
+      "outlet": "ProMarket"
+    },
+    {
+      "id": "0a06afa53115",
+      "source": "gnews-people",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wYXRhdDNPUmpIYmk1U3RGR3FqVGdoWG05UDZub3Nqbk1ENTQzYWk3al9rLVlla2VzOHlEbVpKdTFwdWVIM1VKNjExMXVaRml4Z2doMUhDZnJFQ1U3NUNEdTY1X2VvaGc?oc=5",
+      "title": "Women Shape Anthropic Leadership and Claude AI Development - Demokratis.co.id",
+      "snippet": "Women Shape Anthropic Leadership and Claude AI Development Demokratis.co.id",
+      "published": "2026-11-29T08:04:52.000Z",
+      "outlet": "Demokratis.co.id"
+    },
+    {
+      "id": "ac87b3ee241c",
+      "source": "gnews-people",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3F5dXpaRUZ1ck8xN1dPajZzaFBSeXhZRnlmRkduYnNnYjVKNlE5cUdfWGRYWlB2M2tjc0V2NjZEQzRweTVzb1N6VTBwdFA5RXpVbkRLNnE3bGVFYk53RjlIN3NpelZSQW1pUi1uczRZc3MtSk5ZdWswN25RSkhYckRVT252UU93YnBkY1MxRDZLeWxwYXhMMzYwVkUxQQ?oc=5",
+      "title": "Anthropic (ANT) Joins MSCI Global Standard Indexes: What Changes on November 30? - MEXC",
+      "snippet": "Anthropic (ANT) Joins MSCI Global Standard Indexes: What Changes on November 30? MEXC",
+      "published": "2026-11-30T05:45:24.000Z",
+      "outlet": "MEXC"
+    },
+    {
+      "id": "aa95ae7567fb",
+      "source": "gnews-people",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVFhUdXFXaTZIMDVyVUpfR2VQVUQ4dDFPTmR6TW9DS1NzbTY5UlNleUl4TTgzbVF4M2FYcVRpdGhMU1lTZGItMnM2UUtuRFd1eFBXUDJPZkt5dlFTcDJzN1FrQ2oxNHVIaXd1Um8zWGZNSmlYTGFzOFVjNndwTWtBUjRZaHdwRWtYUFA4bzNHbk42TnQxa2tZUFMydGFNZ0drOWtKWFlrQzJITXdGLTQzWk5SY0szUjRNcG9rSy1QMVY1aldlYWl2a1FpbFV5eDdlanlqdUtYdWhpdU5DcS1j?oc=5",
+      "title": "Anthropic Faces a Double Test: Index Inclusion and a Transparency Reckoning - ad-hoc-news.de",
+      "snippet": "Anthropic Faces a Double Test: Index Inclusion and a Transparency Reckoning ad-hoc-news.de",
+      "published": "2026-11-29T14:05:05.000Z",
+      "outlet": "ad-hoc-news.de"
+    },
+    {
+      "id": "4eb327f3e1f4",
+      "source": "gnews-people",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9keHZ6eDc0MTVMYW5KRG9kZVRhbWhQclZheUZzNmphcUlNeGFCTXFteVEwTlBsSmoydk4zT19LcG83ZVN4V0w1SXE2SWEzU3dBVnBCN09tS2Nnd1I1d1Bmc0YxODZtUzFnTWZZ?oc=5",
+      "title": "Women Shape Anthropic Through Leadership and AI Development - Peradaban.id",
+      "snippet": "Women Shape Anthropic Through Leadership and AI Development Peradaban.id",
+      "published": "2026-11-29T08:01:33.000Z",
+      "outlet": "Peradaban.id"
+    },
+    {
+      "id": "eea99581286e",
+      "source": "gnews-people",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5keTBhNVdNMFBiUW1mcWVtV0RweVdoODl6SWt3LWxfdHJneVVuSUs0WmhxcjFTV2Q0Y2dCcjZIRGhteU85dDJFbjdkVUt3MUZVUHBqSnJDVDExTW9mM0hoZUlxNWg5c3l1RDF5eFp3?oc=5",
+      "title": "Women Shape Anthropic Leadership and Claude AI Development - Limapagi",
+      "snippet": "Women Shape Anthropic Leadership and Claude AI Development Limapagi",
+      "published": "2026-11-29T07:56:22.000Z",
+      "outlet": "Limapagi"
+    },
+    {
+      "id": "9aa05a3fc10c",
+      "source": "gnews-people",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qM1djcFBVYlhZQlFqVnVwcGlMVEtFa3RFTXZDNl9pVjlWbjBYZ19mQnZnRk1BWVVuSDY4SHRpMENfY0poREs2UFVjRktKNm0tRkU2SnM5THNBNkNreVNyb3FOSF9iZWxjVkE?oc=5",
+      "title": "Women Shape Anthropic as Claude Maker Enters Public Markets - SuaraGarut.ID",
+      "snippet": "Women Shape Anthropic as Claude Maker Enters Public Markets SuaraGarut.ID",
+      "published": "2026-11-29T07:57:40.000Z",
+      "outlet": "SuaraGarut.ID"
+    },
+    {
+      "id": "15b76cc8b1ba",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeVFvN3VkenQ1REV0Skd0QjVXZkJXeUFZQ3FSLVBzcWNLZnZNQ2F6dTNlLXNNLWYwbDVmM09aUDl6X00tRFhYZ0hjSDhXWU9mRDAtQ0FQZVlESENpQ0sycUx2US1nVl94T1ctOXdqSGRYRmxXT2FYSnh3bnNnOVJkWlpSYXd1Uzc4cDVpdjJfUXgwalFzT1Q3MGFrVzZQWnJQbnFVejREbWpBSEFwOGZPUHVqM3FDM0k2a3c0TXFNcnBpcHh6TDc5NFV1ckxINzNZZDJXS2k2ejg1TThhbDVYRmQ0RXg5ZjNIMmFOaW92WnE2SHc1RmlYUU5BWQ?oc=5",
+      "title": "If You Invested $1,000 in Anthropic at Its IPO Price, Here's What You'd Have Today - The Globe and Mail",
+      "snippet": "If You Invested $1,000 in Anthropic at Its IPO Price, Here's What You'd Have Today The Globe and Mail",
+      "published": "2026-11-30T03:26:53.000Z",
+      "outlet": "The Globe and Mail"
+    },
+    {
+      "id": "c2e76da8bacd",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFZUb0FGY3MwQnpjbVFua0ltTl9PNnd6SzB6TWdIY09UYkFtTFBqc3lyUEhwNlc3VV9kWlZ0SksxVWJicTY5R0Y3V3JDbmJ1ZTRxeW5jejB5N3JMUFZidU1vWXBpUTVkZGtlLTJoQTVEdnA5Q1BFNXZVTEQxOTFWeXJyeFd4Z0dIdzFsYjFzNG9DaFRQZlNaQWJtR3hTd1hZS2szcWFqTUo?oc=5",
+      "title": "IF Insights: Why Anthropic’s record IPO failed to rescue AI trade - internationalfinance.com",
+      "snippet": "IF Insights: Why Anthropic’s record IPO failed to rescue AI trade internationalfinance.com",
+      "published": "2026-11-30T01:00:50.000Z",
+      "outlet": "internationalfinance.com"
+    },
+    {
+      "id": "4d916d53bf29",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejRnMmdnUXd2VDF5Vk9xQ1lTb3NMMWJWanhnaTNSb252VFFEckFiQkhJVGVDVmNvNlpEU29BS2lRNFk3Qkxjc1RfVnpRLWpzQWlWbGFvcFE1SDdYZExfSlZEOU1mZHRKbmV5Szk3dmpaa0gtTWd1MXl6NldhM3VVRlJKeXNnZWoyWjJaaHhPUkNBcV8wdzA3V3hBTTlJWmhQUXY4MWtn?oc=5",
+      "title": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe - Investor's Business Daily",
+      "snippet": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe Investor's Business Daily",
+      "published": "2026-11-29T14:02:00.000Z",
+      "outlet": "Investor's Business Daily"
+    },
+    {
+      "id": "483e437c367b",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVlB6RElDbXh2eHNJblIzZmtJTXh0ZjI2WXM1eEVnalV2MnR3NGpra2EyTDd2bE9tNTh6TU5VeXNzcm14Sm5yVFhCOF85WHdneVNzVmhSNmxtSHE5VEU4TkNFRzNPVGZfLXZ2OGplWTBaRHN2NVNGNU5teXphSWxlNVZzQ0U0R0xGN3NFbFI4VkIwTDczVEdxd29lcw?oc=5",
+      "title": "NVDA, ANT Stocks: Retail Rotates $4.4B Capital Into These 2 Tech Giants From Other Names In November - Yahoo Finance",
+      "snippet": "NVDA, ANT Stocks: Retail Rotates $4.4B Capital Into These 2 Tech Giants From Other Names In November Yahoo Finance",
+      "published": "2026-11-30T02:46:00.000Z",
+      "outlet": "Yahoo Finance"
+    },
+    {
+      "id": "ed7922bc70b4",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVk94U1hFbjNmMUNfOVRXUVR0YVQ3bUNVS29OTnA2U0c1aDNZV3pyVzdGaXdOR0xmT0ZpUmRaWjdHdFNla0psTlVhZGpOSG5lZk1fZ3hRV0pjNXZRSjZ3NTJzUEtBcG4wY3BpSFVocWFTZDkzcEQ2UTVsbWQzcmZ4ZEItR0RQbHNDcFJPNEZpb0p3c0I5dy15ZDVCZkpJUEV2QUVLek5n?oc=5",
+      "title": "S&P500 Forecast: SPX falls as Anthropic drops post IPO - StoneX",
+      "snippet": "S&P500 Forecast: SPX falls as Anthropic drops post IPO StoneX",
+      "published": "2026-11-29T06:47:49.000Z",
+      "outlet": "StoneX"
+    },
+    {
+      "id": "d2c783787cf8",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa09aekhEWkxBU25XVk1BeUpmczZmZWh4enN0XzItT0Njem9hZ195UDM2SzZ6VU5QTi1IdXlxaHROc0dtSGlYaU9TNDFXTFI0Qlg2V1JLdUN0bC1ydTRFXzFCME1kdEpPSmFMYkxKQmdvV3h2RDZQQzJOb3QtckxBdWU2QVUwVXRxemR4dGJydTIxN1puM3BzTA?oc=5",
+      "title": "Retail investors pour $4B into Nvidia, Anthropic shares in November - Crypto Briefing",
+      "snippet": "Retail investors pour $4B into Nvidia, Anthropic shares in November Crypto Briefing",
+      "published": "2026-11-29T16:27:48.000Z",
+      "outlet": "Crypto Briefing"
+    },
+    {
+      "id": "3ee5fb35a909",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZm9PZnVRTWhhSGlFSHk1WDBsT0gwRXdCcmpYRXpwMllxQjFXV0xHejAwOVNseGc5a1VOVnRINTEzVzEzTHlnc2ZuQVJ0UEVodnN2NnV5SFI1dTM5Tk5kRnFuZjQxTlFXUW9Wcl9kTU9OcmU0NE9KQ09fRVZnSnczTVBiZ2hIQVFQdGpYTzJ3?oc=5",
+      "title": "Anthropic’s expansion will test real estate markets from coast to coast - The Real Deal",
+      "snippet": "Anthropic’s expansion will test real estate markets from coast to coast The Real Deal",
+      "published": "2026-11-29T14:00:00.000Z",
+      "outlet": "The Real Deal"
+    },
+    {
+      "id": "63be2cc64a8d",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEZRSFNjUzEyLW1VamdEcmw3ZFc5V3JjQWFqcG1adzg1bVlMZFRmSnZqTGE5bTFTajBLNGxta2RQSnpBbFhBVjB6VldRc1RDaDlmWTFJcUttQjZ2UjNCMkRzdmlMRkFlOGQ2MS0waWJkdnlGclFDVkZOWjhKV0NlVEdFaUR6UW04eDJidUJpLVk5aTdRSnpoQldiMGdBUQ?oc=5",
+      "title": "Who will reap the riches of the AI Gilded Age? - The Guardian",
+      "snippet": "Who will reap the riches of the AI Gilded Age? The Guardian",
+      "published": "2026-11-29T11:00:00.000Z",
+      "outlet": "The Guardian"
+    },
+    {
+      "id": "703c66dbeaf4",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1NIVGhENFZPSDdtdndHZXFhSkFkS0M3a2Q1MDE3LXlCNk8weUdMQXVsOXJobC04OXV2YjI4am85Z2FXRjNTbWVKYmhHdGV6d0dmQ1ZySGRYbUx0MEtSVUlrRnNDUkduandfc0hFQmdMRTZpTjZhVElYOUE3ellDbnhuZk9tTVVNWVYxVU5n?oc=5",
+      "title": "Anthropic's Record IPO Faces Some Big Questions - Barron's",
+      "snippet": "Anthropic's Record IPO Faces Some Big Questions Barron's",
+      "published": "2026-11-29T10:49:18.000Z",
+      "outlet": "Barron's"
+    },
+    {
+      "id": "2fd028d777ee",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vUl96cVNGclZ2YlM2Sl9FeEpVLVNuQWY5WDlaaVlNalBVbDNoaENfSUUtTDNVZDQxeUIwcDI2UWU5OEFXQWlFc2dFaW1aOUlwaHNsY2VoczN1bDV3VTdBTXdSOUU4UjJnUnNLcjV4SWktWTA?oc=5",
+      "title": "Anthropic PBC (Nasdaq:ANT) - Stock Analysis - Simply Wall St",
+      "snippet": "Anthropic PBC (Nasdaq:ANT) - Stock Analysis Simply Wall St",
+      "published": "2026-11-29T19:11:59.000Z",
+      "outlet": "Simply Wall St"
+    },
+    {
+      "id": "3da6e47f9e3a",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUE5IN0ZhcFQwbWpiZlBoSkNPMGVDLUt1SlZ3RWhQWFQwTWc0NHVGRDUzYjI4TmFPYzBwRnVoSzlBS0hIM0lvb2VfalB6ZzhoLUtlaEFqUTl4a21uZjc3eklzdEMtMTN2ZUppZ0NpN05jbGFuazB5djB0c0hiMXZLQzFZQUt0TUxOeERiRUt6QnZtYXFYQTFBaQ?oc=5",
+      "title": "Sakana AI CEO warns of rapid depreciation in AI foundation models - Crypto Briefing",
+      "snippet": "Sakana AI CEO warns of rapid depreciation in AI foundation models Crypto Briefing",
+      "published": "2026-11-30T07:32:06.000Z",
+      "outlet": "Crypto Briefing"
+    },
+    {
+      "id": "e2de9b88bf5a",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHRGNUVqSHZaRnc4S3JCTjZiTFFlVnBUTTRJV1NSaTRTVV9LWlVZWld0MDA1cWU1MmxwSkJnZ1NaTTdmMFNmZWIwVjJaZ2pTTmJrcGNqUmVGTmktTzRzLVBHN2J6UW5aMjJsR29zQVNJV1VpV3BLYldzeDF0d2JMWEpHZFpCZmdSOW1wU3ZUNkZEbTROY2M5MXFhd1ZjQXYxZ19yRWpwWHk?oc=5",
+      "title": "Anthropic’s Run Rate Is “Plausibly Approaching $1T” by 2027’s End, per Leopold Aschenbrenner. The Stock Just Reclaimed Its IPO Price - Yahoo Finance",
+      "snippet": "Anthropic’s Run Rate Is “Plausibly Approaching $1T” by 2027’s End, per Leopold Aschenbrenner. The Stock Just Reclaimed Its IPO Price Yahoo Finance",
+      "published": "2026-11-29T09:05:20.000Z",
+      "outlet": "Yahoo Finance"
+    },
+    {
+      "id": "aaee1593de53",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVm9ubWdGUjBmak13V3l2TElCRzVpZzZDRUJTeGF3dm9tZmdfLUpld3R1d3VYV3Jxb1VyVG1UVXNfNHhRWHd4NVF2Q3ZuVGpzS0FmZ3dhUjlUNWhQVzlLOF9nU25TMzYtZ0xoTFJzR3RHbDlJN2JRWnRiYmZzLS11a0EyX3h5dnVMWlZXYm9BV28yVUVEcjdNMFM2YVQ0YTNsZkE?oc=5",
+      "title": "Nasdaq 100 Forecast: Anthropic Weighs on NDX Sentiment - FOREX.com",
+      "snippet": "Nasdaq 100 Forecast: Anthropic Weighs on NDX Sentiment FOREX.com",
+      "published": "2026-11-29T22:00:15.000Z",
+      "outlet": "FOREX.com"
+    },
+    {
+      "id": "c5bbc028f428",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LTTFMa0JlaE15SEFIUTVQMmxJV0tvTjM4Slp4UExXcnFrQXQ0ZkhIXzNoWnU1YnluWWtVRU91M1pySlo4SlNidW0yeTB4NmhJbEhkYUhpNA?oc=5",
+      "title": "“Cracks in Expectations for AI Growth”: Anthropic’s Valuation Slides Ahead of IPO as Long-Term Investment Burdens and Regulatory Headwinds Reignite Bubble Concerns - https://economy.ac/",
+      "snippet": "“Cracks in Expectations for AI Growth”: Anthropic’s Valuation Slides Ahead of IPO as Long-Term Investment Burdens and Regulatory Headwinds Reignite Bubble Concerns https://economy.ac/",
+      "published": "2026-11-29T12:40:12.000Z",
+      "outlet": "https://economy.ac/"
+    },
+    {
+      "id": "a7ac87ef259a",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQnIwM3pHb0wxZFFWQkVWd1Rnak16Z0wtOTlfV3p2RkgwTkRYbUFtTUxXRHRHUTRhMGo1V3ZubVdHb0lsUF83cms4Q3J5SU10OFdDTFViajVJWUtONm9BR0p5OE1OcFpqalZORXVRN2VSR2plWUVqV0tVOVBubnR4ZkRVN080NXRFZmV1elJMLVpHaTFXS2MyUnduMko3VDRSTVFYVGNLVHkwT19MdlU0?oc=5",
+      "title": "Anthropic Stock Closes at $91.88 as Musk Says Anthropic May Want More SpaceX Compute - Around Prague",
+      "snippet": "Anthropic Stock Closes at $91.88 as Musk Says Anthropic May Want More SpaceX Compute Around Prague",
+      "published": "2026-11-29T16:41:27.000Z",
+      "outlet": "Around Prague"
+    },
+    {
+      "id": "4e4fb3487408",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSW9QWHc4RVRKajVjOU05T2VKcDlzUDNKcE9sZmpoeDl2M2xseDJZN08tblhLRjhhVDhHSE1NMkd2emp0SmtyQ0pPU2hxOGNfSTlpZ3l4clFGZkhmTXd0ZDZSTWxwUW5WNk1RU3p5MmhwZHg2SHFIQ2NJR3EwbnVJNTdR?oc=5",
+      "title": "Anthropic Stock Price Prediction: Today, Tomorrow, Next Week (ANT) - Traders Union",
+      "snippet": "Anthropic Stock Price Prediction: Today, Tomorrow, Next Week (ANT) Traders Union",
+      "published": "2026-11-29T14:12:10.000Z",
+      "outlet": "Traders Union"
+    },
+    {
+      "id": "0fb256f6b678",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VTnd5aFlOYmVwb2VPTGtaYTN6eWxocEQyOXlJYV9kakJsM1VnUjgxbDBrMlU3d0dVNURYdFljNmlQYnVaeGUxWEx2Vm83N2NTRml5X3NoTEw2aWN1MlRjSlpkNUdISWZ2bFNjWFNQYlYzdFdZdXc?oc=5",
+      "title": "SharpLink's Chalom Sees Ether, Bitcoin Rebound Once Anthropic IPO Cash Drain Ends - BigGo Finance",
+      "snippet": "SharpLink's Chalom Sees Ether, Bitcoin Rebound Once Anthropic IPO Cash Drain Ends BigGo Finance",
+      "published": "2026-11-29T13:35:00.000Z",
+      "outlet": "BigGo Finance"
+    },
+    {
+      "id": "04ebdbd9505d",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc3pPa1BxWUNYQnBhV2t1SnQ3LUZjcF9pU1NnbkduaGJMMGNmUGNfbTNfZkF6UGxsTXp1Z3JKRHNIVkY2YUlhWFM4V3doMnVxQjBGNnBwUjlQZ2hRSnpmck9QX2dLSFdoaWVGSW1ac2VDV3dORnd2eDdBNEs5TU5XNnZtamh3Q21EaUszamhDUVB2XzFH?oc=5",
+      "title": "Anthropic climbs back above its $83 IPO price as MSCI, Russell and Nasdaq-100 additions and a first lockup step near - CEO Economy",
+      "snippet": "Anthropic climbs back above its $83 IPO price as MSCI, Russell and Nasdaq-100 additions and a first lockup step near CEO Economy",
+      "published": "2026-11-29T11:07:00.000Z",
+      "outlet": "CEO Economy"
+    },
+    {
+      "id": "83fc3b6a66ca",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHk4b0JyaEVmckw3MnJTUTAzYktJX3FrMTFRdngyaWJiRnFYcGFLaDU5OXNpZkJoR3hrQUg0NmVQVWNFckJoc0J4aHBwcjg4dDQ5Z0pEUndlNXhQQjU2cHVxZE5NWXdpY0JvSXJwbk9Ta09tZWw3bkRlNmdwamN2ZUhWbHlPeXptNUVRN1A1SElIRE5BSUtSYi14c2Qzbm5ndGd4YldBMjlxUTJvWnRZMW1zekhWSVAxblJoTm96d3hLOUtx?oc=5",
+      "title": "Nasdaq 100 forecast: Markets turn jittery as Anthropic debuts at 34% above IPO - FOREX.com",
+      "snippet": "Nasdaq 100 forecast: Markets turn jittery as Anthropic debuts at 34% above IPO FOREX.com",
+      "published": "2026-11-29T01:44:42.000Z",
+      "outlet": "FOREX.com"
+    },
+    {
+      "id": "137317588f60",
+      "source": "gnews-ipo",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNjM1bXdmRkYxWXFtOUxEWGptbHJQejBUM0ZkbGtRd0xRcHlIOFBWaG5EQXBJMjQyWkNHWkFSTm54LUQ5aG1aa25fMXJwMHZpOWZLWjZFaVZZN3Q3eHQxbUZPTnBJb2w3RU05ek9QYlVjOVU4TS1qVWVHOXRzcW0yQjhjVzdnWUs1RUlaa20ySkNQZHJXTTAzXzFKQm1CUG4tOGZyRTk4ajFPTVI4OVZRTG9DTWY5R3dqQlVPTGZLa2lnN0hRckFYYWNiR29ERGZTYkJ1LUF2cHYzRzdnRjlwcGFuaTFVVzFVRlQ3NGtreHA1cm9lNDhjUldlSGxWb1paNVU4aVcwQQ?oc=5",
+      "title": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - TradingView",
+      "snippet": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing TradingView",
+      "published": "2026-11-29T11:10:56.000Z",
+      "outlet": "TradingView"
+    },
+    {
+      "id": "e73dbf0b65a0",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zY2lnZ3I0NEhhUm9XUXZHREVBaElmaGNmaS1qWFd0STZSUUxFTkRNUjFqMkxLTkZ0QW9TWms5VVNqbE4yQ0FiX0g2ZGxwM29YUHN5SHQybGhKQkNCNEY5VkZrc3l5a1JPSElucTFtdW5mdlBBWUtreFRB?oc=5",
+      "title": "Эге Эрдил: политика США и Anthropic подрывает координацию с Китаем по ИИ - Techora.ru",
+      "snippet": "Эге Эрдил: политика США и Anthropic подрывает координацию с Китаем по ИИ Techora.ru",
+      "published": "2026-11-30T08:36:57.000Z",
+      "outlet": "Techora.ru"
+    },
+    {
+      "id": "60217fd36704",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOC1BMy00YnNwTTdsY2VxSkdkb19EV0tuTGd0NjJlWV9LYXU5MVRlbWJvSkk5NjFsWE5iU3lGV05Db1Y5ZHNQV0pkNlQ4R0JDbmZuaGRNWkRUR2dyQ1g3eThaNzRJc2dLNkl5WjJWLUx4Y1hJa1p6ZnpRTVBEdU00R1dGYzIxckxFOXd5TERXeVZ4X1N2S1hhTExDRQ?oc=5",
+      "title": "В Anthropic отвергли обвинения в умышленных ошибках со стороны Claude - ForkLog",
+      "snippet": "В Anthropic отвергли обвинения в умышленных ошибках со стороны Claude ForkLog",
+      "published": "2026-11-30T06:14:22.000Z",
+      "outlet": "ForkLog"
+    },
+    {
+      "id": "6daeb08974a4",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzdVTHF2VjZCSjRuNzk0amVJOXQxMWg3U2NvUVhFelpIUWZsdUpaeWJ3ZWg2UlluZ2luOWtVanZ5ZFdQUDk4VUJWUzZJQXpoaXd4eTJCa1dqckFjQXBLbnRIendlUUNKSkR5N3AySzdCcXFqNEt4ZzZNdHpxazJoN3FONVBuOXIxYVRIRFdZQ1MwZHdLNzFCbGJnRTdHbS15eHfSAacBQVVfeXFMTVRib01wa0tycnhpWk9vZzZRMjJidDBaNUxJVTFIVmVSLWdzdUl5QzZXd0llQ2stYm82Qkp0aUltQ2VvR1hpNkNIR1d2M0ZlMGtIUGRMUXBfblNpb0RrYVBtZU1iNTlBMUI2bDNGU2lCYnlHbWt0RnNpOTBFTkRzQlZVeEVfVWpmeTBMU05SM0p5VnJXamVHMEVraklJb1ZUMU9Eb3pMeTA?oc=5",
+      "title": "Anthropic отрицает, что Claude саботирует чужие исследования в сфере ИИ - 3DNews",
+      "snippet": "Anthropic отрицает, что Claude саботирует чужие исследования в сфере ИИ 3DNews",
+      "published": "2026-11-29T22:49:00.000Z",
+      "outlet": "3DNews"
+    },
+    {
+      "id": "416393f8ef9a",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9lcU5VREM1QXdZaVltZFpWQkZrNGR4OU5USkRlVlhYY2oxY0hnSmVFcnRzMldsRkMyX21pM0pvbHNVSmM?oc=5",
+      "title": "Anthropic не согласна с обвинениями в саботаже Claude при программировании ИИ-задач - Runet.news",
+      "snippet": "Anthropic не согласна с обвинениями в саботаже Claude при программировании ИИ-задач Runet.news",
+      "published": "2026-11-30T07:00:28.000Z",
+      "outlet": "Runet.news"
+    },
+    {
+      "id": "65fa2599618e",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGUXFGZTR4NFpSQzZnZEJOVzIwTFp0Z3NTSDlNdlpJY3pwX19OYTl5Mzk2cmJFeFhMRktyVngxbW5CVVMyTlU5LU5TNHB6ejc4TURLOWR6WmZVNXc?oc=5",
+      "title": "Anthropic выявила страх слежки у сотрудников при внедрении ИИ - Startpack",
+      "snippet": "Anthropic выявила страх слежки у сотрудников при внедрении ИИ Startpack",
+      "published": "2026-11-30T01:11:30.000Z",
+      "outlet": "Startpack"
+    },
+    {
+      "id": "34bff11e9f59",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRUpTYTRBdUJDYW5ZSkNMaXdrRG01WTVvMENjRFZkYnhtYm83VXVLRnI4MGhXU1N2Z2t4aGhZeHBnS1JQd1hjZTI1VzkzSWc3ZGdGZjB3d0RSNzZicUlQellDX3ZLVmtQamFhNGNYSFFlaVotWFVfdjVTanBMNHRqalZ2Vk9oS2M1QmlWNmpmWmVkdWNNRWgxTzM4Um9NS3c?oc=5",
+      "title": "Наш ИИ может быть опасен! 7 фактов об Anthropic – Оценки - Finversia",
+      "snippet": "Наш ИИ может быть опасен! 7 фактов об Anthropic – Оценки Finversia",
+      "published": "2026-11-29T17:29:48.000Z",
+      "outlet": "Finversia"
+    },
+    {
+      "id": "3b27777b0f7f",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQlZXa3A5WjZNTmw5bVE2VmtZbEhoUU1JVFlKVGFVSUpHTFpFVXc4T01DR2RJenRvcEJSZlVDX1lTNGZoQXY4RGNIRWZON2J5cElsVGF4dGQtREticTd5QXg4d3E5TkRkMThaWGVJLS10WEJqMTBkMHZERUhrZGdsWHU5U1ZraklBNXFORDVHX2VtRG9fZDJNbjVQNmtFVVZfR0N5UF9ucDIzclI3a3hPdG9VSQ?oc=5",
+      "title": "Нервная неделя Anthropic и новые листинги в Европе: главное об IPO к 29 ноября - Oninvest",
+      "snippet": "Нервная неделя Anthropic и новые листинги в Европе: главное об IPO к 29 ноября Oninvest",
+      "published": "2026-11-29T17:01:00.000Z",
+      "outlet": "Oninvest"
+    },
+    {
+      "id": "43688a312e35",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWGdmWmNESE9KZC1NdEFSbGRSOWVjRENnMHl0YldJNFVnSFdWUVJTNTYxdldjeHNmOHB5a3JOSDYydXp5Ny0zYU5TYXZIVkVXbGV5T01kT2NSZnYwclVENzRrR3V2MWxMU2tvYmNkaFNxV0dxczhyVDg1ZzlKWDFWb3B1QTNEQ1RsTUgwdGQ0cHFYN2UxTkJnaU1abmRVbzUzTzJvamI5dTk4dUpLalh1c19LN3JHeGRl?oc=5",
+      "title": "До 90% владельцев аккаунтов Claude из России могли потерять доступ к сервису - Финансы Mail",
+      "snippet": "До 90% владельцев аккаунтов Claude из России могли потерять доступ к сервису Финансы Mail",
+      "published": "2026-11-30T01:34:45.000Z",
+      "outlet": "Финансы Mail"
+    },
+    {
+      "id": "70a3347b0e0c",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWE1yVW5HcXNUWmZnVXd6NTljeVFWT1JqZGpPVkhFTklGLUpMdEI3TlZmQ1UtdTJuTnhiWDZkZ21pNmE5d1gzQUdCakZDeDdqRGttVXFhc2ZXMGhvTWN2THgwMUJJTVVmNzNIV1JHX2l3N3lkNnRhNm5rSkVBNElNUER0R2pJTEM1OFFlWkpkYjdJbzQ4WlMxWmxVN2d6Wl84Z1pMZERoMkhWWUdqUFdOdzJLbDdva0YzUkVHWEpLZ3FPMDBQX2NSN2t0TjROU05zdFdnMVQ0M3ZhM2JBc2plUDBWUkVXdUlUX0p6dmdrTkZuQzg0V3dETWRWRXU?oc=5",
+      "title": "Компания Anthropic опровергла обвинения в том, что чат-бот Claude обучен намеренно саботировать работу пользователей - NUR.KZ",
+      "snippet": "Компания Anthropic опровергла обвинения в том, что чат-бот Claude обучен намеренно саботировать работу пользователей NUR.KZ",
+      "published": "2026-11-30T02:47:55.000Z",
+      "outlet": "NUR.KZ"
+    },
+    {
+      "id": "d6fe317a201e",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TRFNHdFhIdzJGSlZ2RnkwWWV0aWZYODhIeURucTBDWFU1Y01KVzJXdnZ2enZoQ3dmSnpSLUxOQjVfWG9LUFAyalBGRnVWMWphdHhxMkpwYkxmeVpUOUdPOHEteDk3RTFLQ1llVGZB?oc=5",
+      "title": "Anthropic (xStocks Tokenized) - CoinDesk",
+      "snippet": "Anthropic (xStocks Tokenized) CoinDesk",
+      "published": "2026-11-30T05:43:36.000Z",
+      "outlet": "CoinDesk"
+    },
+    {
+      "id": "00bbc6a49f70",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjdpZjQwX3Q5NU5wTjhZLW5OUzlmUkw1WEUtX0tQbzRkR1lLcjNRekNhS1VZNkxUdi1OXzliLUU4TVBPUE5XTzJhOFVLQXROYnlhNVZfTlJOVUcxT2xpSFVjTGQxYnJpN2pnUlNNb1lTaEtkTjFhYjR6MnNwYjBRUGUyTzdEalpzN2hBalktQWhFSTlyY3hLODUzTkpNa1hZM0NsY3c4aC1GYTZBTGJONg?oc=5",
+      "title": "В Anthropic отвергли обвинения в умышленных ошибках со стороны Claude - CryptoRank",
+      "snippet": "В Anthropic отвергли обвинения в умышленных ошибках со стороны Claude CryptoRank",
+      "published": "2026-11-30T06:50:24.000Z",
+      "outlet": "CryptoRank"
+    },
+    {
+      "id": "ddc51eb260bf",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcWZMWlhIRE85LURNeGppb3VSZ01WY0JBWGRGS0hVNXZFdzF1aTFoYTZEd3lHTzZtUUx0MHhnTkxPNWJJZEJmRkpKZnFQV2RQNDRCdU9nVGlHcWZXQngxQ1d3ajZZQTVpWU9lNS04N1dJb3JRd2dhcGliVUk4MFRUT2Z3RnIwRkpFV083MWc3QUN4QTg0T3NsaWNxUllRZzZ3dlVyY0U1a0pxOVoxVE9sX1A0dVd4RG5pS3FKZk1TTVEteDRFNlFWTUJ1QkU?oc=5",
+      "title": "Anthropic объяснила ограничения Claude — чат-бот действует осторожно, а не намеренно - NV Техно",
+      "snippet": "Anthropic объяснила ограничения Claude — чат-бот действует осторожно, а не намеренно NV Техно",
+      "published": "2026-11-30T08:01:00.000Z",
+      "outlet": "NV Техно"
+    },
+    {
+      "id": "568d07cd442e",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uT0RSS2E1RkZXRWljSXNUSHpQektLdTRkaFAyOF9PdXhUZE9BUDhZWmx4WTJvWWtReHVuUUlLV1ZqMTV6SkhWdGt6NjIzZy1MVEV2SmdYRzhLUER5a0E?oc=5",
+      "title": "Самоулучшение ИИ помогло Gemini догнать Anthropic: что рассказал новый глава Google DeepMind - Код.ру",
+      "snippet": "Самоулучшение ИИ помогло Gemini догнать Anthropic: что рассказал новый глава Google DeepMind Код.ру",
+      "published": "2026-11-29T10:47:53.000Z",
+      "outlet": "Код.ру"
+    },
+    {
+      "id": "4a62e9a510f7",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjVEdWhFTXBMUHRhY19aNGszbF9qaTZvc0YxVlhLWUFtbGR0OEJTSDVJRkd3T3FUUGk3Z3BxWWlzbktyZ1pQQlpSMmF4OVFKY281THl2R2dUdEhIdVMyOFE3TGZvTFl1MkU2SGxzd1Y5VTd1X0I0aXlsVGFwWFVheU95RDloVlV1dGU2cVAtSmVXaml3?oc=5",
+      "title": "Anthropic заблокировала программиста с инвалидностью из-за паспорта РФ, апелляция — за минуту - Techora.ru",
+      "snippet": "Anthropic заблокировала программиста с инвалидностью из-за паспорта РФ, апелляция — за минуту Techora.ru",
+      "published": "2026-11-29T09:08:21.000Z",
+      "outlet": "Techora.ru"
+    },
+    {
+      "id": "38d8725ac163",
+      "source": "gnews-ru",
+      "tier": 3,
+      "kind": "rss",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNjZndF9sTUMwdTBrZWpJbWFZaERoUlRXY1VHcENBOUJpcThBTDJ4enhHSng1ajQ5dU5uZUFCMnQ5SHlzYS0td3M5MEdxRkdHejFxeldGMmNZaGpZR2p4QW5TdTg4ZWpiYS16ZXh6Y2lsUUdrRy1XUFpqRVBHRDNIUzRIN3prZW9VMjZHbE93S2dBN2RSVnU5dzhNeGNxeDY5dTVJUlYwQlFvWk9lRWZyMnJDNzFUUdIBuwFBVV95cUxObFI3RVRfZDFrVWZDZjFFSGRwQ2VUSllYa3VGNnJ6NW50cTZJOC1fVHRscEgwUDFZZ0ZOd0xTVjVuWFExTFdDQ252a3BzNUYxNzZkSGdnVFFUTjdTek1pbTdnOXgzVktUZi0yWnNWblVWblR4ZUtrWDA1aG9PMENfeVNmNHlpdmhKbG12UzNlOHdBTmc4eFE0Z29FTTBPTWhhc0pQZ0hNRS1zTmdiZXA2SzRGVnI2MTN4ZnBz?oc=5",
+      "title": "Claude обвинили в саботаже ИИ-исследований: Anthropic перегнула с защитой от конкурентов - 3DNews",
+      "snippet": "Claude обвинили в саботаже ИИ-исследований: Anthropic перегнула с защитой от конкурентов 3DNews",
+      "published": "2026-11-29T07:52:00.000Z",
+      "outlet": "3DNews"
+    }
+  ]
+}
