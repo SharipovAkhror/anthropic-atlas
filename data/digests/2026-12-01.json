@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T16:38:39.242Z",
+  "auto": true,
+  "headline": {
+    "ru": "Новое у Anthropic: 6 публикаций",
+    "en": "New from Anthropic: 6 publications"
+  },
+  "summary": {
+    "ru": "Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex; Ireland Gender Pay Gap Report; Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud. Обновлений документации и справки: 7.",
+    "en": "Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex; Ireland Gender Pay Gap Report; Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud."
+  },
+  "news": [],
+  "library": [
+    "b2710b632b",
+    "e83ff695a7",
+    "c763cc3b94",
+    "89b0c45ffa",
+    "a1eea06d92",
+    "78b981a4ab",
+    "f480cbc7af",
+    "807d32cc91",
+    "4e0a623be9",
+    "74bd35bb1a",
+    "3d40954202",
+    "eddfebd56e",
+    "348594f2ce"
+  ],
+  "added": [],
+  "updated": [],
+  "removed": [],
+  "stats": {
+    "sourcesOk": 18,
+    "sourcesFailed": 1,
+    "candidates": 127,
+    "failedSources": [
+      "sec-edgar"
+    ]
+  }
+}

@@ -149,7 +149,7 @@ Claude Sonnet 4.6
 128K tokens
 $3 / MTok
 $15 / MTok
-Claude Sonnet 4.5
+Claude Sonnet 4.5 
 200K tokens
 64K tokens
 $3 / MTok
