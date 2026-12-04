@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T01:28:14.440Z",
+  "auto": true,
+  "headline": {
+    "ru": "Joint statement on transition to post-quantum cryptography",
+    "en": "Joint statement on transition to post-quantum cryptography"
+  },
+  "summary": {
+    "ru": "Новая публикация Anthropic. Всего новых материалов за день: 17.",
+    "en": "A new Anthropic post. New materials today: 17."
+  },
+  "news": [],
+  "library": [
+    "91f533693d",
+    "04d52ab519",
+    "f87d49340a",
+    "505b9c7ce8",
+    "cbb7be56fb",
+    "812d585bd3",
+    "a02add4c22",
+    "3855494334",
+    "f90d9ac00a",
+    "96158aaa75",
+    "ed1971ec9f",
+    "492a52df05",
+    "baaa781489",
+    "db20f10976",
+    "7f6ba5fc93",
+    "276e5717ea",
+    "9a65e85abc"
+  ],
+  "added": [],
+  "updated": [],
+  "removed": [],
+  "stats": {
+    "sourcesOk": 18,
+    "sourcesFailed": 1,
+    "candidates": 117,
+    "failedSources": [
+      "sec-edgar"
+    ]
+  }
+}

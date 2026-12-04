@@ -1,18 +1,19 @@
-Anthropic Atlas · 2026-12-03
-**Новое у Anthropic: 6 публикаций**
-From Claude Code to an AI-native SDLC; Claude Managed Agents for Amazon Bedrock; New ways to build with Claude on AWS. Обновлений документации и справки: 4.
+Anthropic Atlas · 2026-12-04
+**Joint statement on transition to post-quantum cryptography**
+Новая публикация Anthropic. Всего новых материалов за день: 17.
 
-Новое в библиотеке (10):
-• From Claude Code to an AI-native SDLC — https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc
-• Claude Managed Agents for Amazon Bedrock — https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock
-• New ways to build with Claude on AWS — https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws
-• Run Claude on premises via AWS AI Factories — https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories
-• Finding logic bugs without general-purpose bug oracles — https://www.anthropic.com/research/finding-logic-bugs
-• Wellbeing and AI use: a study of 2,000 Claude users — https://www.anthropic.com/research/wellbeing-ai-use
-• Amazon Bedrock — https://platform.claude.com/docs/en/managed-agents/amazon-bedrock
-• Use Claude for Apple Watch — https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch
-• Turn on the new version of projects for your Team or Enterprise organization — https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization
-• Manage Claude in Academy for your organization — https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization
+Новое в библиотеке (17):
+• Capitec Case Study — https://claude.com/customers/capitec
+• etoro Case Study — https://claude.com/customers/etoro
+• MVB Bank Case Study — https://claude.com/customers/mvb-bank
+• Solve Intelligence Case Study — https://claude.com/customers/solve-intelligence
+• Building Long-Running Agents for Finance with Rogo and Claude — https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude
+• How legal teams can get started with Claude — https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude
+• Understanding the business value of Claude Code — https://claude.com/resources/articles/understanding-the-business-value-of-claude-code
+• Looking back on the 2026 midterms — https://www.anthropic.com/research/2026-midterms
+• Containing AI agents with honeytokens — https://www.anthropic.com/research/honeytokens
+• Joint statement on transition to post-quantum cryptography — https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+…и ещё 7 — на доске.
 
 Автоматическая проверка источников: доступны 18, недоступны: sec-edgar.
 Доска: https://anthropic-atlas.vercel.app
