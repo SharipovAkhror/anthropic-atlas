@@ -1,6 +1,20 @@
 {
   "digests": [
     {
+      "date": "2026-12-05",
+      "headline": {
+        "ru": "Новое у Anthropic: 2 публикации",
+        "en": "New from Anthropic: 2 publications"
+      },
+      "counts": {
+        "news": 0,
+        "added": 0,
+        "updated": 0,
+        "removed": 0,
+        "library": 4
+      }
+    },
+    {
       "date": "2026-12-04",
       "headline": {
         "ru": "Joint statement on transition to post-quantum cryptography",

@@ -245,6 +245,7 @@ Responsible disclosure policy
 Terms of service: Commercial
 Terms of service: Consumer
 Usage policy
+ Console
 List Models
  GET /v1/models
 List available models.
@@ -322,4 +323,3 @@ has_more : boolean
 Indicates if there are more results in the requested page direction.
 last_id : string or null
 Last ID in the data list. Can be used as the after_id for the next page.
- Console

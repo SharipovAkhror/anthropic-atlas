@@ -1,6 +1,11 @@
 Alignment Science Blog
 Alignment Science Blog
 Articles
+December 2026
+Helpful, Honest, and Harmless Robots
+In stress tests, Claude models that are nearly always helpful, honest, and harmless in text-based hypotheticals
+can be much less aligned and safe when controlling a simulated robot in the same everyday
+situations, often because they fail to understand their environment.
 November 2026
 Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications
 With no extra training, a model's own neurons beat SAEs and text search at

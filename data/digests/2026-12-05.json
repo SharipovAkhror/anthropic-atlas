@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T08:25:30.851Z",
+  "auto": true,
+  "headline": {
+    "ru": "Новое у Anthropic: 2 публикации",
+    "en": "New from Anthropic: 2 publications"
+  },
+  "summary": {
+    "ru": "Measuring model capabilities for pacing the frontier; Helpful, Honest, and Harmless Robots. Обновлений документации и справки: 2.",
+    "en": "Measuring model capabilities for pacing the frontier; Helpful, Honest, and Harmless Robots."
+  },
+  "news": [],
+  "library": [
+    "2f690693b7",
+    "632e20fb82",
+    "ed911eca18",
+    "0d0a069b73"
+  ],
+  "added": [],
+  "updated": [],
+  "removed": [],
+  "stats": {
+    "sourcesOk": 18,
+    "sourcesFailed": 1,
+    "candidates": 124,
+    "failedSources": [
+      "sec-edgar"
+    ]
+  }
+}
